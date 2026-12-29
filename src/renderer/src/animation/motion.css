@@ -1,0 +1,287 @@
+.motionTab,
+.motionControl,
+.motionMenu,
+.motionFoot,
+.motionLabels > div,
+.motionPresets > label {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+}
+.motionTab button,
+.motionControl > button,
+.motionPanel button,
+.motionPrompt button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  flex: none;
+  background: transparent;
+  min-height: 21px;
+  border: 0;
+  border-radius: 4px;
+  color: #b9c5d9;
+  padding: 3px 5px;
+  font-size: 11px;
+  white-space: nowrap;
+  cursor: pointer;
+}
+.motionControl > button,
+.transformUI .motionControl > button {
+  min-width: 16px;
+  min-height: 21px;
+  padding: 2px;
+  background: none;
+  display: flex;
+  color: #97a6bc;
+  align-items: center;
+  justify-content: center;
+}
+.motionControl > button:disabled,
+.motionTab button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+.motionTab button:hover,
+.motionPanel button:hover,
+.motionControl button:hover {
+  background: #303947;
+  color: white;
+}
+.motionTab button[aria-pressed='true'],
+.motionControl button[aria-pressed='true'],
+.motionPanel button[aria-pressed='true'] {
+  color: #88b7ff;
+  background: #294b80;
+}
+.motionControl strong {
+  font-size: 11px;
+  flex: 1;
+  font-weight: 550;
+  color: #9fb4d4;
+}
+.transformUI .motionControl:has(strong) {
+  margin-top: 5px;
+  padding: 3px;
+  background: #1a1d23;
+  border-radius: 4px;
+  flex: 1 0 100%;
+}
+.motionControl {
+  gap: 0;
+  min-width: 68px;
+}
+.motionControl button[aria-pressed='true'] svg {
+  color: #82b3ff;
+}
+.motionPrompt {
+  background: #1c1d21;
+  border: 1px solid #454a54;
+  color: #e0e5ef;
+  border-radius: 9px;
+  padding: 18px;
+  margin: auto;
+}
+.motionPrompt::backdrop {
+  background: #080a0d99;
+}
+.motionPrompt button {
+  display: block;
+  width: 100%;
+  padding: 7px 10px;
+  background: #333a43;
+  margin-top: 9px;
+}
+.motionPresets {
+  display: grid;
+  gap: 6px;
+}
+.motionPresets > label {
+  justify-content: space-between;
+}
+.transformUI .motionPresets > label input[type='number'] {
+  max-width: 45%;
+}
+.motionExpand {
+  pointer-events: auto;
+  cursor: pointer;
+  font-size: 13px;
+  min-width: 16px;
+  padding: 0 3px;
+}
+.motionExpand:hover {
+  color: white;
+  background: #294b80;
+}
+.motionPanel {
+  min-height: 0;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  background: #1c1d21;
+  border-bottom: 1px solid #454a54;
+  outline: none;
+  user-select: none;
+  font:
+    11px 'Segoe UI',
+    sans-serif;
+}
+.motionPanel[data-split='true'] {
+  flex: 1.25;
+}
+.motionMenu,
+.motionFoot {
+  overflow-x: auto;
+  scrollbar-width: none;
+  flex: none;
+  white-space: nowrap;
+  border-bottom: 1px solid #30343c;
+  padding: 3px 6px;
+  height: 30px;
+}
+.motionMenu select,
+.motionMenu input {
+  font-size: 11px;
+  height: 22px;
+  min-width: 0;
+  width: auto;
+  background: #17181c;
+  border: 1px solid #363b46;
+  padding: 0 4px;
+  border-radius: 4px;
+  color: #d4deef;
+  flex: none;
+  max-width: 135px;
+}
+.motionMenu input {
+  width: 45px;
+}
+.motionSurface {
+  min-height: 0;
+  flex: 1;
+  overflow: auto hidden;
+  overflow-y: auto;
+  overflow-x: hidden;
+  scrollbar-width: thin;
+}
+.motionGrid {
+  flex: 1;
+  min-width: 0;
+  position: sticky;
+  top: 21px;
+  touch-action: none;
+  background: #15171b;
+  pointer-events: auto;
+  font:
+    10px Consolas,
+    monospace;
+}
+.motionGrid .motionMark,
+.motionGrid .timeHandle,
+.motionPath .pathGrip {
+  cursor: grab;
+  pointer-events: all;
+}
+.motionGrid .motionMark:hover path,
+.motionGrid .timeHandle:hover,
+.motionPath .pathGrip:hover {
+  stroke: #fff;
+  stroke-width: 2;
+}
+.motionRuler {
+  height: 21px;
+  position: sticky;
+  top: 0;
+  background: #1a1d22;
+  z-index: 3;
+  border-bottom: 1px solid #363d48;
+}
+.motionRuler > b {
+  position: absolute;
+  left: 0;
+  color: #98bbf3;
+  line-height: 21px;
+  padding-left: 10px;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+.motionRuler > div {
+  height: 100%;
+  position: relative;
+  overflow: hidden;
+  cursor: text;
+}
+.motionRuler i {
+  position: absolute;
+  border-left: 1px solid #454a54;
+  bottom: 0;
+  padding-left: 4px;
+  height: 17px;
+  line-height: 13px;
+  color: #afb9cb;
+  font:
+    10px Consolas,
+    monospace;
+}
+.motionRuler i:empty {
+  height: 5px;
+}
+.motionLabels {
+  flex: none;
+  border-right: 1px solid #454a54;
+  overflow-y: auto;
+  scrollbar-width: thin;
+}
+.motionLabels > div {
+  height: 29px;
+  padding: 0 5px;
+  gap: 3px;
+  border-bottom: 1px solid #2b303a;
+}
+.motionLabels > div[data-current='true'] {
+  background: #294b805e;
+  box-shadow: inset 2px 0 #4285ff;
+}
+.motionLabels > div > button {
+  flex: 0 1 auto;
+  overflow: hidden;
+  white-space: nowrap;
+  padding: 2px;
+}
+.motionLabels small {
+  margin-left: auto;
+  color: #d5e0ee;
+  font:
+    11px Consolas,
+    monospace;
+}
+.motionFoot {
+  height: 25px;
+  color: #a0adbf;
+  gap: 7px;
+  border-top: 1px solid #30343c;
+}
+.motionFoot input {
+  width: 90px;
+  accent-color: #4285ff;
+}
+.motionFoot input + input {
+  width: 20%;
+  min-width: 85px;
+}
+.motionFoot strong {
+  font-weight: 400;
+  color: #e5ecfa;
+}
+.motionFoot span {
+  color: #f5ba61;
+  margin-left: auto;
+}
+.motionClose {
+  margin: auto;
+}
+.motionPath {
+  outline: none;
+}

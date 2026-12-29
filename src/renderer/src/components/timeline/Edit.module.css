@@ -1,0 +1,154 @@
+.overlay {
+  position: absolute;
+  inset: 34px 0 0;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 3;
+}
+.gap,
+.trim,
+.guide,
+.bracket {
+  box-sizing: border-box;
+  position: absolute;
+}
+.gap,
+.trim {
+  background: repeating-linear-gradient(135deg, #222736c0 0 7px, #4261a4b0 7px 14px);
+  border: 2px dashed currentColor;
+  overflow: hidden;
+  white-space: nowrap;
+  padding: 5px;
+  font: 12px Consolas;
+}
+.gap {
+  color: #d7e9ff;
+  background: #4c8cff40;
+  border-color: #74a9ff;
+}
+.bracket {
+  width: 10px;
+  border: 3px solid currentColor;
+  border-right: none;
+}
+.bracket[data-edge='end'] {
+  transform: translateX(-100%) rotate(180deg);
+}
+.bracket[data-roll='true'] {
+  box-shadow: -5px 0 #39c987;
+}
+.guide {
+  height: 100%;
+  border-left: 2px solid currentColor;
+}
+.guide span {
+  position: absolute;
+  white-space: nowrap;
+  background: #141517fa;
+  padding: 5px 9px;
+  font: 12px Consolas;
+  border-radius: 3px;
+}
+.gapTools {
+  font-size: 11px;
+  max-width: 146px;
+  height: 24px;
+  padding: 1px 4px;
+}
+.preview {
+  pointer-events: none;
+  position: fixed;
+  z-index: 1200;
+  left: 50%;
+  top: 16%;
+  transform: translateX(-50%);
+  width: min(710px, 86vw);
+  font: 12px/1.8 system-ui;
+  background: #181a20f7;
+  padding: 10px 13px;
+  border: 1px solid;
+  color: #dee6f0;
+  box-shadow: 0 10px 40px #000b;
+  border-radius: 6px;
+  font-variant-numeric: tabular-nums;
+}
+.preview header {
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+.pair {
+  display: flex;
+  gap: 4px;
+  margin-bottom: 6px;
+}
+.still {
+  position: relative;
+  aspect-ratio: 16/9;
+  flex: 1;
+  min-width: 0;
+  display: grid;
+  place-items: center;
+  background: #08090c;
+}
+.still video,
+.still img {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.still small {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: #000b;
+  padding: 2px 6px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.menu {
+  position: fixed;
+  z-index: 800;
+  display: flex;
+  flex-direction: column;
+  background: #23252c;
+  color: #e7eaf0;
+  font: 12px system-ui;
+  box-shadow: 0 10px 32px #000a;
+  border: 1px solid #444854;
+  width: 234px;
+  padding: 5px;
+  max-height: calc(100vh - 12px);
+  overflow: auto;
+  border-radius: 6px;
+}
+.menu button,
+.menu small {
+  padding: 4px 9px;
+  min-height: 26px;
+  text-align: left;
+  flex: none;
+}
+.menu button:enabled:hover {
+  background: #356cce;
+  border-radius: 3px;
+}
+.menu small {
+  color: #88bcff;
+}
+
+.changes {
+  max-height: 42vh;
+  overflow: auto;
+  line-height: 1.85;
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+}
+.sample {
+  height: 160px;
+  max-width: 100%;
+  background: black;
+  object-fit: contain;
+}

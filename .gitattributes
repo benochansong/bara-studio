@@ -1,0 +1,14 @@
+# Keep the build fingerprint stable on Windows checkouts.
+* text=auto eol=lf
+*.cmd text eol=crlf
+# The approved build includes the original line endings of this notice.
+/THIRD_PARTY_NOTICES.md -text
+*.barastudio -text
+*.pdf binary
+*.ico binary
+*.jpg binary
+*.png binary
+*.mp4 binary
+*.webm binary
+*.mp3 binary
+*.wav binary

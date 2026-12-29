@@ -1,0 +1,171 @@
+.sy {
+  grid-template-columns: minmax(211px, 20%) minmax(315px, 1fr) minmax(328px, 32%);
+}
+.sy .sy-head,
+.sy-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 5px;
+}
+.sy-head > b {
+  font-size: 14px;
+  letter-spacing: 0.015em;
+}
+.sy-settings > .sy-head {
+  margin-bottom: 16px;
+}
+.sy-settings > .sy-head button {
+  color: #9ec4ff;
+}
+.sy-settings input:not([type]),
+.sy-fill {
+  max-width: 100%;
+  width: 100%;
+}
+.sy-monitor {
+  min-height: 0;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+.sy-monitor > .asr-view {
+  flex: 1;
+  gap: 3px;
+}
+.sy .sy-monitor > .asr-side {
+  padding: 6px;
+  scrollbar-gutter: auto;
+  flex-wrap: wrap;
+}
+.sy-modes {
+  display: flex;
+  gap: 3px;
+}
+.sy-actions {
+  justify-content: center;
+}
+.sy .sy-actions > button.asr-action {
+  width: auto;
+}
+.sy-actions button {
+  flex: auto;
+}
+.sy .sy-actions .asr-action {
+  margin: 0;
+}
+.sy .sy-apply:enabled {
+  background: #166a50;
+  border-color: #42b883;
+}
+.sy .sy-list {
+  overflow: auto;
+  position: relative;
+  height: clamp(142px, 22vh, 330px);
+  scrollbar-gutter: stable;
+}
+.sy-list > div {
+  position: relative;
+}
+.sy-list > div > div {
+  position: absolute;
+  display: flex;
+  gap: 4px;
+  align-items: center;
+  left: 0;
+  right: 0;
+  height: 45px;
+}
+.sy .sy-row {
+  text-align: left;
+  width: 100%;
+  flex: 1;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  background: #202228;
+  border-color: #2e3036;
+}
+.sy .sy-row small,
+.sy-row b {
+  display: block;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.sy-row b {
+  font-weight: 500;
+}
+.sy .sy-critical {
+  color: #ff9898;
+  border-left: 3px solid #e05252;
+}
+.sy .sy-warning {
+  color: #f5b942;
+  border-left: 3px solid #f5b942;
+}
+.sy .sy-info {
+  color: #9ac4ff;
+}
+.sy-summary {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 5px;
+  padding: 10px;
+  background: #16181e;
+  color: #c2cedf;
+  margin-bottom: 8px;
+  border-radius: 5px;
+}
+.sy-summary b {
+  color: #71d9af;
+}
+.sy-scene {
+  margin-top: 8px;
+  border-top: 1px solid #363942;
+  padding-top: 6px;
+}
+.sy-scene > small {
+  max-height: 70px;
+  overflow: auto;
+}
+.sy-marks {
+  position: relative;
+  overflow: hidden;
+  background: #1c1d21;
+}
+.sy-marks canvas {
+  display: block;
+  height: 36px;
+  width: 100%;
+  cursor: crosshair;
+}
+.sy-marks i {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: white;
+  pointer-events: none;
+}
+.sy-compare {
+  display: grid;
+  place-items: center;
+  position: relative;
+  background: #121315;
+}
+.sy-compare canvas {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  position: absolute;
+}
+.sy-compare small {
+  position: absolute;
+  top: 7px;
+  left: 7px;
+  color: white;
+  background: #1119;
+  padding: 3px;
+  z-index: 1;
+}

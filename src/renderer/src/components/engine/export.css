@@ -1,0 +1,108 @@
+.eng.exportPage {
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  grid-template-columns: clamp(240px, 21vw, 390px) minmax(0, 1fr) clamp(300px, 26vw, 510px);
+  grid-template-rows: minmax(0, 1fr) auto;
+  gap: 6px;
+  padding: 6px;
+  background: #101114;
+}
+.exportPage section {
+  min-height: 0;
+  overflow: auto;
+  gap: 11px;
+  padding: 16px;
+  background: #1c1d21;
+  border: 1px solid #2b2f36;
+}
+.exportPage section > * {
+  flex-shrink: 0;
+}
+.exportPage h3,
+.exportPage button {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+.exportPage button {
+  justify-content: center;
+}
+.exportPage section:first-child .engField {
+  display: block;
+}
+.exportPage hr {
+  width: 100%;
+  border: 0;
+  border-top: 1px solid #343840;
+}
+.exportPage code {
+  color: #8ab6ff;
+  font:
+    12px Consolas,
+    monospace;
+}
+.exportPage .dest {
+  user-select: text;
+  background: #141517;
+  padding: 8px;
+  border-radius: 4px;
+}
+.exportPage .ready {
+  color: #79ddae;
+}
+.exportBar {
+  grid-column: 1 / -1;
+  background: #1c1d21;
+  padding: 12px 16px;
+  border-radius: 5px;
+}
+.exportBar button {
+  padding: 9px 22px;
+}
+.exportBar button.primary {
+  background: #2864ca;
+  border-color: #4285ff;
+}
+.outputMonitor {
+  min-width: 0;
+  min-height: 0;
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr) auto auto;
+  gap: 8px;
+  padding: 12px;
+  background: #17181c;
+  border-radius: 6px;
+}
+.offMonitor {
+  position: fixed;
+  display: flex;
+  left: -3000px;
+  width: 640px;
+  height: 360px;
+  visibility: hidden;
+  pointer-events: none;
+}
+.outputScreen {
+  min-height: 0;
+  background: #0e0e10;
+}
+.outputScreen canvas {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.outputMonitor input {
+  accent-color: #4285ff;
+}
+@media (max-width: 1160px) {
+  .eng.exportPage {
+    grid-template-columns: 222px minmax(0, 1fr) 270px;
+  }
+  .exportBar button {
+    padding: 6px 12px;
+  }
+  .outputMonitor .engActions {
+    justify-content: center;
+  }
+}

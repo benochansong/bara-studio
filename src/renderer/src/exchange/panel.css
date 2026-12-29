@@ -1,0 +1,233 @@
+dialog:has(.bxGrid),
+dialog:has([data-testid='canvas-panel']) {
+  width: min(890px, 92vw);
+  max-width: 94vw;
+}
+.bx {
+  color: #e3e6ef;
+  font-size: 12px;
+  line-height: 1.48;
+  min-width: 0;
+}
+.bx button,
+.bx select,
+.bx input:not([type='checkbox']) {
+  font: inherit;
+  color: inherit;
+  border: 1px solid #383e4a;
+  border-radius: 5px;
+  background: #262930;
+  min-height: 29px;
+  padding: 4px 9px;
+  min-width: 0;
+}
+.bx button {
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  white-space: normal;
+  text-align: start;
+}
+.bx option {
+  background: #202328;
+}
+.bx button:hover:not(:disabled),
+.bx button[aria-pressed='true'] {
+  background: #243d68;
+  border-color: #446ca5;
+  color: #c6e0ff;
+}
+.bx .bxPrimary {
+  background: #2267d9;
+  color: #fff;
+  border-color: #4285ff;
+}
+.bx button:disabled {
+  cursor: default;
+  opacity: 0.45;
+}
+.bx fieldset {
+  min-inline-size: 0;
+  border: none;
+  margin: 0;
+  padding: 0;
+}
+.bx .bxActions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.bx nav {
+  padding-bottom: 12px;
+  border-bottom: 1px solid #383e4a;
+  margin-bottom: 12px;
+}
+.bx .bxApps,
+.bxApps.bx,
+.bxEngine.bx {
+  display: grid;
+  gap: 9px;
+  padding-block: 8px;
+  min-width: 0;
+}
+.bx h3 {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  margin: 0;
+  font-size: 14px;
+}
+.bx p,
+.bx small,
+.bx b {
+  margin: 0;
+  overflow-wrap: anywhere;
+  white-space: normal;
+}
+.bx small,
+.bx p {
+  color: #b5bdcd;
+  font-size: 11.5px;
+}
+.bx [role='alert'],
+.bx .warn {
+  padding: 5px;
+  color: #ffcb88;
+}
+.bxNotice {
+  position: absolute;
+  right: 14px;
+  bottom: 34px;
+  z-index: 9;
+  max-width: min(520px, 90%);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px;
+  border: 1px solid #414753;
+  background: #1c1d21;
+  border-radius: 8px;
+  box-shadow: 0 6px 24px #0006;
+}
+.bxNotice span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.bxNotice button {
+  flex-shrink: 0;
+}
+.bxConnections {
+  max-height: 55vh;
+  overflow: auto;
+}
+.bxEngine {
+  margin-top: 16px;
+  border-top: 1px solid #414753;
+  padding-top: 16px;
+}
+.bxGrid {
+  display: grid;
+  grid-template-columns: minmax(180px, 30%) minmax(0, 1fr);
+  gap: 14px;
+  max-height: 62vh;
+  min-height: 300px;
+}
+.bxList,
+.bxDetail {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  min-width: 0;
+  padding: 4px 6px 6px 1px;
+  overflow: auto;
+}
+.bxDetail > * {
+  flex-shrink: 0;
+}
+.bxList {
+  border-right: 1px solid #393c41;
+  padding-inline-end: 11px;
+}
+.bxList label,
+.bxDetail > label {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  overflow-wrap: anywhere;
+}
+.bxDetail > label {
+  justify-content: space-between;
+}
+.bxDetail > label select,
+.bxDetail > label input {
+  width: 58%;
+}
+.bxVirtual {
+  overflow: auto;
+  flex: auto;
+}
+.bxVirtual button {
+  position: absolute;
+  width: 100%;
+  height: 51px;
+  overflow: hidden;
+}
+.bxVirtual span {
+  min-width: 0;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+.bxVirtual small {
+  display: block;
+  white-space: nowrap;
+}
+.bxList img {
+  width: 48px;
+  height: 36px;
+  object-fit: contain;
+}
+.bxPreview,
+.bxPair img,
+.bxList img {
+  background: repeating-conic-gradient(#21242a 0% 25%, #2a2e36 25% 50%) 0/14px 14px;
+  border-radius: 4px;
+}
+.bxPreview {
+  position: relative;
+  align-self: center;
+  max-width: 100%;
+  height: clamp(110px, 21vh, 216px);
+  overflow: hidden;
+  isolation: isolate;
+}
+.bxPreview img {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  inset: 0;
+  object-fit: contain;
+}
+.bxPair {
+  display: flex;
+  gap: 8px;
+}
+.bxPair > div {
+  flex: 1;
+  min-width: 0;
+}
+.bxPair img {
+  display: block;
+  object-fit: contain;
+  width: 100%;
+  height: clamp(88px, 17vh, 168px);
+  margin-bottom: 5px;
+}
+.prefs:has(.bxApps) .form {
+  display: block;
+  min-width: 0;
+  overflow: auto;
+}

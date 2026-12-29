@@ -1,0 +1,49 @@
+.px-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: 1px;
+  flex: none;
+  margin: 0 6px;
+}
+.px-switch button {
+  font-size: 11px;
+  padding: 4px 7px;
+  background: #292d34;
+  border-radius: 3px;
+  color: #d7dce6;
+}
+.px-switch button[aria-pressed='true'] {
+  background: #254571;
+  color: #d8ebff;
+}
+.px-label {
+  position: absolute;
+  left: 10px;
+  bottom: 8px;
+  background: #141517e6;
+  color: #d4edff;
+  font: 11px/1.5 system-ui;
+  padding: 3px 7px;
+  border-radius: 4px;
+  z-index: 5;
+  pointer-events: none;
+}
+.px-list {
+  max-height: 224px;
+  overflow: auto;
+}
+.px-list > div {
+  border-top: 1px solid #343840;
+  padding: 7px 2px;
+  overflow-wrap: anywhere;
+}
+.proxy-settings progress {
+  width: 100%;
+  accent-color: #4285ff;
+}
+.proxy-settings select {
+  min-width: 0;
+}
+.proxy-settings button {
+  padding: 3px 9px;
+}

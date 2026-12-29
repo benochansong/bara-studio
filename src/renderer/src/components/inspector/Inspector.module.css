@@ -1,0 +1,82 @@
+.inspector {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  overflow: hidden;
+}
+.tabs {
+  display: flex;
+  gap: 0;
+  padding: 0 8px;
+  border-bottom: 1px solid var(--border-main);
+  container-type: inline-size;
+}
+.tabs button {
+  flex: 1;
+  gap: 5px;
+  padding: 0;
+  height: 39px;
+  font-size: 12px;
+  border-radius: 0;
+  border-bottom: 2px solid transparent;
+}
+.tabs button[aria-pressed='true'] {
+  border-color: var(--accent-primary);
+  background: transparent;
+  color: #7eaeff;
+}
+@container (max-width:261px) {
+  .tabs button svg {
+    display: none;
+  }
+}
+.pointer {
+  width: 40px;
+  height: 36px;
+  border: 1.6px dashed #626d80;
+  position: relative;
+  margin-bottom: 14px;
+  border-radius: 4px;
+}
+.pointer svg {
+  position: absolute;
+  right: -12px;
+  bottom: -12px;
+  fill: var(--bg-panel);
+  color: #8695ad;
+  stroke-width: 1.7;
+}
+.properties {
+  border: 0;
+  min-width: 0;
+  overflow: auto;
+  padding: 0 12px 12px;
+  margin: 0;
+}
+.properties h3 {
+  font-size: 12px;
+  overflow-wrap: anywhere;
+  color: var(--text-secondary);
+}
+.properties details {
+  border-top: 1px solid var(--border-main);
+  padding-bottom: 8px;
+}
+.properties summary {
+  padding: 10px 0;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.properties details[open] summary svg {
+  transform: rotate(90deg);
+}
+.properties label {
+  margin: 4px 0;
+  font-size: 12px;
+}
+.properties input[type='range'] {
+  width: 100%;
+}

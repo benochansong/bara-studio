@@ -1,0 +1,170 @@
+:root:lang(ko) #studio,
+:root:lang(ko) dialog,
+:root:lang(ko) .prefs {
+  font-family: Pretendard, 'Noto Sans KR', 'Malgun Gothic', 'Segoe UI', sans-serif;
+}
+:root:lang(en) #studio {
+  font-family: Inter, 'Segoe UI', Arial, 'Malgun Gothic', sans-serif;
+}
+#timeline,
+.regionPanel output {
+  direction: ltr;
+  font-variant-numeric: tabular-nums;
+}
+.localeToggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  background: none;
+  color: inherit;
+  border: 0;
+  cursor: pointer;
+  padding: 3px 6px;
+  flex-shrink: 0;
+}
+.localeToggle:hover,
+.localeToggle:focus-visible {
+  color: #99bdff;
+}
+.prefs:has(.regionPanel) {
+  width: min(730px, 80vw);
+  max-width: 100%;
+}
+.prefs:has(.regionPanel) .form,
+.projectForm:has(.regionContent) .form {
+  overflow: auto;
+  min-width: 0;
+  max-height: min(65vh, 620px);
+  display: block;
+}
+.regionPanel,
+.regionContent {
+  display: grid;
+  gap: 9px;
+  min-width: 0;
+  font-size: 12px;
+  width: 100%;
+  padding: 2px 6px 8px 1px;
+  box-sizing: border-box;
+}
+.regionPanel h3,
+.regionContent h3 {
+  margin: 4px 0;
+  font-size: 14px;
+  color: #edf3ff;
+}
+.regionPanel p,
+.regionContent p,
+.regionContent small {
+  margin: 0;
+  line-height: 1.55;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  color: #aeb8c8;
+}
+.regionPanel output {
+  padding: 10px 12px;
+  border: 1px solid #344a6e;
+  border-radius: 6px;
+  background: #172337;
+  line-height: 1.8;
+  color: #c9dfff;
+}
+.regionPanel .regionContent {
+  border-top: 1px solid #383a41;
+  padding-top: 12px;
+}
+.regionActions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.regionActions button,
+.regionActions input,
+.prefSearch {
+  font: inherit;
+  min-width: 0;
+  background: #24272d;
+  color: #e0e5ec;
+  border: 1px solid #41454e;
+  border-radius: 4px;
+  padding: 7px 9px;
+}
+.regionActions button:not(:disabled) {
+  cursor: pointer;
+}
+.regionActions button:disabled {
+  opacity: 0.55;
+}
+.regionActions input {
+  flex: 1 0 110px;
+}
+.prefSearch {
+  max-width: 100%;
+  width: 100%;
+  box-sizing: border-box;
+  margin-block-end: 6px;
+}
+.prefs aside button {
+  white-space: normal;
+  line-height: 1.3;
+  min-height: 28px;
+  height: auto;
+  overflow-wrap: anywhere;
+}
+.regionContent label.field,
+.regionPanel label.field {
+  display: grid;
+  grid-template-columns: minmax(94px, 1fr) minmax(145px, 1.25fr);
+  gap: 10px;
+  align-items: center;
+  min-height: 28px;
+  height: auto;
+  white-space: normal;
+}
+.regionContent select,
+.regionPanel select {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+}
+dialog:has(.regionPanel) {
+  width: min(810px, 94vw);
+}
+:root[data-pseudo='true'] .prefs button {
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+.ai-row .aiLookup {
+  flex: 0 1 115px;
+  min-width: 88px;
+  max-width: 145px;
+}
+.prefs aside {
+  overflow: auto;
+}
+.dialogBody details p,
+.dialogBody [role='alert'] {
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+  line-height: 1.5;
+}
+
+.localeIssue {
+  font-size: 12px;
+  line-height: 1.55;
+  user-select: text;
+  overflow-wrap: anywhere;
+}
+.localeIssue summary {
+  cursor: pointer;
+  margin-block: 6px;
+}
+.localeIssue pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  max-height: 28vh;
+  overflow: auto;
+}

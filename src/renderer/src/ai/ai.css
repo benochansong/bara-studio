@@ -1,0 +1,217 @@
+.ai-space {
+  background: #141517;
+  color: #f5f5f5;
+  display: grid;
+  height: 100%;
+  min-height: 0;
+  grid-template-columns: clamp(134px, 15%, 204px) minmax(330px, 1fr) clamp(210px, 23%, 310px);
+  grid-template-rows: auto minmax(0, 1fr) auto;
+  gap: 1px;
+  overflow: auto;
+  line-height: 1.55;
+}
+.ai-space > :is(header, aside, footer, .ai-body) {
+  padding: 14px;
+  background: #1c1d21;
+  min-width: 0;
+  overflow: auto;
+  overflow-wrap: anywhere;
+}
+.ai-space > :is(header, footer) {
+  grid-column: 1/-1;
+  padding: 8px 14px;
+}
+.ai-space > footer {
+  max-height: 165px;
+  color: #aeb6c5;
+}
+.ai-space > footer > span {
+  float: right;
+}
+.ai-space .ai-body {
+  padding: 18px 22px;
+  background: #191a1e;
+}
+.ai-space :is(h2, h3) {
+  font-size: 13px;
+  letter-spacing: 0.03em;
+  margin: 10px 0;
+  color: #dce6f9;
+}
+.ai-space :is(input, button, select, textarea) {
+  font: inherit;
+  background: #141517;
+  border: 1px solid #393c43;
+  border-radius: 5px;
+  color: #f5f5f5;
+  min-width: 0;
+  max-width: 100%;
+  padding: 5px 8px;
+  margin: 2px 0;
+}
+.ai-space textarea {
+  resize: vertical;
+  user-select: text;
+  width: 100%;
+  line-height: 1.6;
+  padding: 11px;
+}
+.ai-space label {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  margin: 5px 0;
+  color: #c1c6cf;
+}
+.ai-space label :is(select, input:not([type='checkbox'])) {
+  width: 50%;
+  flex: auto;
+  max-width: 65%;
+}
+.ai-space label input[type='number'] {
+  max-width: 43%;
+}
+.ai-space input[type='checkbox'] {
+  accent-color: #4285ff;
+}
+.ai-space button {
+  background: #272a30;
+  cursor: pointer;
+}
+.ai-space button:hover:enabled {
+  border-color: #4285ff;
+}
+.ai-space button[aria-pressed='true'] {
+  background: #22395c;
+  color: #bfd7ff;
+  border-color: #4285ff;
+}
+.ai-space button.primary {
+  background: #3174e5;
+  border-color: #4285ff;
+  color: white;
+  font-weight: 600;
+}
+.ai-space button:disabled {
+  opacity: 0.46;
+  cursor: default;
+}
+.ai-space .ai-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+.ai-space .ai-link {
+  width: 100%;
+  display: block;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+.ai-space .ai-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 235px), 1fr));
+  gap: 18px;
+}
+.ai-grid > section {
+  min-width: 0;
+}
+.ai-space summary {
+  cursor: pointer;
+  color: #bac8de;
+  margin: 8px 0;
+}
+.ai-space article {
+  padding: 12px 0;
+  border-bottom: 1px solid #393c43;
+}
+.ai-space pre {
+  max-height: 260px;
+  overflow: auto;
+  font: inherit;
+  white-space: pre-wrap;
+  user-select: text;
+}
+.ai-space :is(small, p) {
+  color: #aeb6c5;
+  user-select: text;
+}
+.ai-space em {
+  color: #f5b942;
+  font-style: normal;
+}
+.ai-space em[data-ok='true'] {
+  color: #42b883;
+}
+.ai-space strong {
+  color: #ff8d8d;
+}
+
+.ai-consent {
+  border: 1px solid #505864;
+  border-radius: 12px;
+  max-width: min(740px, 90vw);
+  max-height: 85vh;
+  overflow: auto;
+  background: #1c1d21;
+  color: #f5f5f5;
+  padding: 22px;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+.ai-consent::backdrop {
+  background: #000a;
+}
+.ai-consent pre {
+  background: #111317;
+  padding: 14px;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  max-height: 38vh;
+  overflow: auto;
+  user-select: text;
+}
+.ai-consent button {
+  background: #273346;
+  border-radius: 5px;
+  padding: 9px 14px;
+  margin-right: 8px;
+  color: inherit;
+}
+.ai-consent strong {
+  color: #f5b942;
+}
+.ai-space progress {
+  accent-color: #4285ff;
+  max-width: 100%;
+}
+
+.ai-space > header.ai-row {
+  gap: 6px 14px;
+  padding: 6px 12px;
+  max-height: 160px;
+}
+.ai-space .ai-nav-group {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  flex-wrap: wrap;
+}
+.ai-space .ai-nav-group > b {
+  font-size: 11px;
+  color: #9db5d7;
+  padding-right: 4px;
+}
+.ai-space > header.ai-row button {
+  padding: 4px 7px;
+  margin: 0;
+  white-space: nowrap;
+  font-size: 12px;
+}
+.ai-space .pr .pr-metrics strong {
+  color: #f5f5f5;
+}
+.ai-space .pr .pr-bar label {
+  margin: 0;
+}

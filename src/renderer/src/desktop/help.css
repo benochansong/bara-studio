@@ -1,0 +1,102 @@
+dialog:has(.help60),
+dialog:has(.diag60) {
+  width: min(880px, 90vw);
+}
+dialog:has(> .dialogBody > .about60) {
+  width: min(640px, 90vw);
+}
+.help60,
+.diag60 {
+  width: min(810px, 77vw);
+  max-width: 100%;
+  padding: 4px;
+  color: var(--text-primary);
+}
+.about60 {
+  width: min(565px, 70vw);
+  max-width: 100%;
+  padding: 12px 8px;
+}
+:is(.help60, .about60, .diag60) > nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 12px;
+}
+:is(.help60, .about60, .diag60) > nav button,
+.read60 button {
+  background: #292d36;
+  border: 1px solid #363c47;
+  border-radius: 5px;
+  padding: 7px 10px;
+  height: auto;
+  text-align: left;
+  line-height: 1.4;
+  gap: 6px;
+  display: flex;
+  align-items: center;
+}
+:is(.help60, .about60, .diag60) > nav button:hover,
+.read60 button:hover,
+.help60 button[aria-pressed='true'] {
+  background: #233d65;
+  border-color: #488aff;
+  color: white;
+}
+.read60 {
+  display: grid;
+  grid-template-columns: minmax(150px, 31%) 1fr;
+  height: min(57vh, 520px);
+  gap: 16px;
+}
+.read60 aside,
+.read60 section {
+  overflow: auto;
+  min-width: 0;
+}
+.read60 aside input {
+  width: 100%;
+  margin-bottom: 9px;
+}
+.read60 aside button {
+  margin: 0 0 2px;
+  width: 100%;
+  background: transparent;
+  border-color: transparent;
+}
+.read60 section {
+  background: #191b20;
+  border-radius: 6px;
+  padding: 22px;
+  overflow-wrap: anywhere;
+}
+.read60 h2 {
+  margin: 22px 0 16px;
+  line-height: 1.4;
+}
+.read60 p,
+.about60 p {
+  font-size: 14px;
+  line-height: 1.65;
+  color: #ccd1dc;
+  white-space: pre-wrap;
+}
+.about60 dl > div {
+  display: grid;
+  grid-template-columns: 28% 1fr;
+  gap: 8px;
+  line-height: 1.4;
+  padding: 6px;
+  border-top: 1px solid #363b44;
+}
+.about60 dt {
+  color: #acb5c6;
+}
+.about60 dd {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+.about60 p:last-of-type {
+  font-size: 12px;
+  color: #9daec9;
+}

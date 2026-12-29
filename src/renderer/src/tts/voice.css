@@ -1,0 +1,224 @@
+.voice,
+.voice-empty {
+  height: 100%;
+  min-height: 0;
+  color: #f4f4f5;
+  background: #141517;
+  font:
+    13px/1.45 'Segoe UI',
+    sans-serif;
+}
+.voice-empty {
+  padding: 36px;
+}
+.voice {
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr) auto;
+  overflow: hidden;
+}
+.voice header,
+.voice footer,
+.voice .v-line,
+.voice h3 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.voice header,
+.voice footer {
+  padding: 9px 16px;
+  min-height: 36px;
+  background: #1c1d21;
+  gap: 14px;
+}
+.voice header small,
+.voice footer span {
+  margin-right: auto;
+}
+.voice footer strong {
+  color: #ff928d;
+}
+.voice footer span {
+  overflow-wrap: anywhere;
+}
+.voice fieldset {
+  border: 0;
+  padding: 0;
+  margin: 0;
+  min-width: 0;
+  min-height: 0;
+}
+.voice .v-main {
+  display: grid;
+  gap: 2px;
+  grid-template-columns: minmax(192px, 20%) minmax(370px, 1fr) minmax(235px, 23%);
+  overflow: auto;
+  background: #101114;
+}
+.voice aside,
+.voice article {
+  min-width: 0;
+  min-height: 0;
+  overflow: auto;
+  background: #1c1d21;
+  padding: 10px 14px;
+  scrollbar-gutter: stable;
+}
+.voice article {
+  background: #17181c;
+  padding: 10px 20px;
+}
+.voice h3 {
+  font-size: 14px;
+  margin: 6px 0 13px;
+}
+.voice h3:not(:first-child) {
+  margin-top: 18px;
+  border-top: 1px solid #32343b;
+  padding-top: 12px;
+}
+.voice small {
+  display: block;
+  font-size: 12px;
+  color: #b3b6c2;
+  margin: 5px 0;
+  overflow-wrap: anywhere;
+}
+.voice button,
+.voice input,
+.voice textarea,
+.voice select,
+.voice-empty button {
+  border: 1px solid #383b44;
+  background: #24262b;
+  border-radius: 6px;
+  padding: 6px 9px;
+  color: inherit;
+  min-width: 0;
+  max-width: 100%;
+  height: auto;
+  font: inherit;
+}
+.voice button {
+  cursor: pointer;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.voice button:not(:disabled):hover,
+.voice button[aria-pressed='true'],
+.voice .v-card[data-on='true'] {
+  color: white;
+  background: #263655;
+  border-color: #4285ff;
+}
+.voice button.v-blue {
+  background: #2861d7;
+  color: white;
+  border-color: #4285ff;
+}
+.voice :disabled:not(fieldset) {
+  opacity: 0.52;
+  cursor: default;
+}
+.voice textarea,
+.voice select,
+.voice input:not([type='checkbox']) {
+  width: 100%;
+  background: #111216;
+}
+.voice textarea {
+  resize: vertical;
+  display: block;
+  margin: 7px 0;
+  line-height: 1.6;
+}
+.voice input[type='number'] {
+  max-width: 86px;
+}
+.voice .v-line > * {
+  flex: 0 1 auto;
+}
+.voice .v-line input:not([type='checkbox']),
+.voice .v-line select {
+  flex: 1 1 64px;
+}
+.voice label,
+.voice .v-line,
+.voice select {
+  margin: 5px 0;
+}
+.voice label {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.voice label b,
+.voice label input[type='number'] {
+  margin-left: auto;
+}
+.voice input,
+.voice progress {
+  accent-color: #4285ff;
+}
+.voice input[type='range'] {
+  padding: 2px;
+}
+.voice .v-card,
+.voice .v-player,
+.voice details {
+  margin: 9px 0;
+  padding: 9px;
+  border-radius: 8px;
+  background: #24262b;
+  border: 1px solid #34363c;
+}
+.voice summary {
+  cursor: pointer;
+  font-weight: 600;
+  color: #becff7;
+}
+.voice details[open] summary {
+  margin-bottom: 8px;
+}
+.voice .v-card button:first-child {
+  font-weight: 600;
+}
+.voice .v-table {
+  max-height: 180px;
+  overflow: auto;
+  border: 1px solid #383b44;
+  border-radius: 7px;
+  margin: 8px 0;
+}
+.voice .v-table button {
+  display: grid;
+  align-items: center;
+  grid-template-columns: 32px 12% 1fr auto;
+  width: 100%;
+  text-align: left;
+  border: 0;
+  border-bottom: 1px solid #30323b;
+  border-radius: 0;
+  gap: 8px;
+}
+.voice .v-table span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.voice .v-table small {
+  margin: 0;
+  color: #aeccff;
+}
+.voice .v-player audio {
+  width: 100%;
+  height: 34px;
+}
+.voice .v-player {
+  border-color: #54407f;
+}
+.voice .v-card small {
+  color: #9eddbf;
+}

@@ -1,0 +1,323 @@
+.oc {
+  background: #141517;
+  color: #fff;
+  width: min(1250px, 96vw);
+  height: min(890px, 94vh);
+  padding: 0;
+  border: 1px solid #41444b;
+  border-radius: 14px;
+  box-shadow: 0 38px 100px #0009;
+  font:
+    14px/1.45 'Segoe UI',
+    'Malgun Gothic',
+    sans-serif;
+  --muted: #a0a4ae;
+  --accent: #4285ff;
+  --edge: #34373f;
+  max-width: 98vw;
+  max-height: 98vh;
+  margin: auto;
+}
+.oc[open] {
+  display: flex;
+  flex-direction: column;
+}
+.oc::backdrop {
+  background: #08090bbb;
+}
+.oc :is(header, footer, .oc-row, nav) {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.oc header,
+.oc footer {
+  padding: 14px 21px;
+  background: #1c1d21;
+}
+.oc header {
+  border-bottom: 1px solid var(--edge);
+}
+.oc header strong {
+  font-size: 17px;
+  margin-right: 22px;
+}
+.oc header > svg {
+  color: #7facff;
+}
+.oc footer {
+  border-top: 1px solid var(--edge);
+}
+.oc section {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 310px;
+  min-height: 0;
+  flex: 1;
+}
+.oc .oc-content,
+.oc aside {
+  padding: 24px;
+  overflow-y: auto;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  align-items: stretch;
+}
+.oc .oc-content > *,
+.oc aside > * {
+  flex-shrink: 0;
+}
+.oc aside {
+  background: #1c1d21;
+  border-left: 1px solid var(--edge);
+  gap: 10px;
+}
+.oc :is(h2, h3, h4, p) {
+  margin: 0;
+}
+.oc h2 {
+  font-size: 23px;
+  letter-spacing: -0.4px;
+}
+.oc h3 {
+  font-size: 17px;
+}
+.oc h4 {
+  margin-top: 8px;
+  border-top: 1px solid var(--edge);
+  padding-top: 14px;
+}
+.oc p,
+.oc small,
+.oc summary,
+.oc .oc-pair span {
+  font-size: 13px;
+  color: var(--muted);
+  overflow-wrap: anywhere;
+}
+.oc .oc-pair {
+  display: flex;
+  gap: 10px;
+  justify-content: space-between;
+}
+.oc .oc-pair b {
+  font-weight: 500;
+}
+.oc .oc-grow {
+  flex: 1;
+  min-width: 0;
+}
+.oc :is(button, select, input, textarea) {
+  font: inherit;
+  color: inherit;
+  box-sizing: border-box;
+  min-width: 0;
+  border-radius: 7px;
+  outline-offset: 2px;
+  accent-color: var(--accent);
+}
+.oc :is(select, input:not([type='range'], [type='checkbox']), textarea) {
+  background: #181a1e;
+  border: 1px solid #3c4049;
+  padding: 9px 11px;
+  width: 100%;
+  color: white;
+}
+.oc :is(input, select, textarea):focus {
+  outline: 1px solid var(--accent);
+}
+.oc textarea {
+  resize: vertical;
+  line-height: 1.65;
+}
+.oc textarea.oc-hero {
+  padding: 16px;
+  background: #202227;
+  font-size: 18px;
+  height: 88px;
+}
+.oc button {
+  display: inline-flex;
+  background: #292c33;
+  gap: 7px;
+  padding: 8px 12px;
+  border: 1px solid transparent;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-weight: 500;
+  font-size: 13px;
+  min-height: 34px;
+}
+.oc button svg {
+  height: 16px;
+  width: 16px;
+}
+.oc header button,
+.oc nav button {
+  background: transparent;
+  color: #bcc1cc;
+}
+.oc button:not(:disabled):hover {
+  background: #353e52;
+}
+.oc button:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+.oc button.on {
+  color: #b7d2ff;
+  background: #223356;
+  border-color: #42619a;
+}
+.oc button.primary {
+  padding: 10px 19px;
+  background: #286bdf;
+  font-weight: 600;
+  color: white;
+}
+.oc button.primary:hover {
+  background: var(--accent);
+}
+.oc .oc-grid,
+.oc .oc-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 15px;
+}
+.oc fieldset {
+  border: none;
+  margin: 0;
+  padding: 0;
+  min-width: 0;
+}
+.oc fieldset:not(.oc-row) {
+  display: grid;
+  gap: 12px;
+}
+.oc label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 13px;
+  color: #c7ccd5;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.oc label.tick {
+  flex-direction: row;
+  align-items: center;
+  gap: 8px;
+}
+.oc input[type='checkbox'] {
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+}
+.oc article,
+.oc .oc-assets {
+  background: #202227;
+  border-radius: 8px;
+  padding: 14px;
+  display: grid;
+  gap: 10px;
+}
+.oc .oc-assets {
+  max-height: 165px;
+  overflow: auto;
+  margin-top: 8px;
+}
+.oc .oc-strip {
+  display: flex;
+  overflow-x: auto;
+  gap: 10px;
+  padding-bottom: 6px;
+}
+.oc .oc-strip button,
+.oc .oc-cards button {
+  width: 162px;
+  display: flex;
+  align-items: flex-start;
+  text-align: left;
+  flex-direction: column;
+  flex-shrink: 0;
+  white-space: normal;
+  max-height: 93px;
+  overflow: hidden;
+  justify-content: flex-start;
+  overflow-wrap: anywhere;
+}
+.oc .oc-cards button {
+  width: auto;
+  max-height: 140px;
+  padding: 16px;
+}
+.oc .oc-film,
+.oc .oc-slate {
+  position: relative;
+  display: grid;
+  height: clamp(180px, 32vh, 380px);
+  background: #090b0d;
+  border-radius: 9px;
+  overflow: hidden;
+  place-items: center;
+}
+.oc .oc-film canvas,
+.oc .oc-slate img {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.oc .oc-slate img {
+  opacity: 0.45;
+}
+.oc .oc-slate strong,
+.oc .oc-slate small {
+  z-index: 1;
+  color: white;
+  padding: 8px;
+  background: #191a1da8;
+}
+.oc .oc-slate strong {
+  font-size: 22px;
+}
+.oc .oc-line {
+  margin-right: auto;
+}
+.oc progress {
+  width: 100%;
+  accent-color: var(--accent);
+}
+.oc .oc-warn,
+.oc [role='alert'] {
+  color: #fac68a;
+}
+.oc [role='alert'] {
+  padding: 7px 20px;
+  background: #3e281d;
+}
+.oc .oc-path {
+  font-size: 12px;
+  user-select: text;
+}
+@media (max-width: 940px) {
+  .oc section {
+    grid-template-columns: minmax(0, 1fr) 250px;
+  }
+  .oc header strong {
+    margin-right: 0;
+  }
+  .oc header button {
+    padding: 5px;
+  }
+  .oc aside,
+  .oc .oc-content {
+    padding: 14px;
+  }
+  .oc footer {
+    gap: 4px;
+  }
+}

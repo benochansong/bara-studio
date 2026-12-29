@@ -1,0 +1,129 @@
+#studio-setup {
+  position: fixed;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  background: #090c12cc;
+  backdrop-filter: blur(8px);
+  z-index: 12000;
+  -webkit-app-region: no-drag;
+  color: #e7ebf3;
+  font:
+    14px 'Segoe UI',
+    'Malgun Gothic',
+    sans-serif;
+  letter-spacing: 0;
+}
+#studio-setup > section {
+  display: grid;
+  grid-template-columns: 224px 1fr;
+  width: min(902px, 96vw);
+  height: min(564px, 93vh);
+  background: #1b1e25;
+  border: 1px solid #3c424f;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 25px 100px #07080ca0;
+}
+#studio-setup aside {
+  padding: 34px 18px;
+  background: #12151b;
+}
+#studio-setup small {
+  display: block;
+  color: #8d98ae;
+  margin: 7px 9px;
+}
+#studio-setup nav {
+  display: grid;
+  gap: 6px;
+  margin-top: 54px;
+}
+#studio-setup button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  color: #dce3ef;
+  background: #272c36;
+  border: 1px solid #39404e;
+  border-radius: 7px;
+  padding: 11px 16px;
+  cursor: pointer;
+  min-height: 36px;
+}
+#studio-setup nav button {
+  border: 0;
+  background: none;
+  justify-content: start;
+  color: #97a2b6;
+}
+#studio-setup button:hover {
+  background: #303847;
+  color: white;
+}
+#studio-setup button:is([aria-current='true'], [aria-pressed='true']) {
+  background: #253750;
+  color: #98c6ff;
+  border-color: #5286c4;
+}
+#studio-setup main {
+  padding: 36px 40px 26px;
+  min-height: 0;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+#studio-setup header {
+  font-size: 11px;
+  color: #98c6ff;
+  letter-spacing: 1.6px;
+  font-weight: 650;
+}
+#studio-setup h1 {
+  font-size: 31px;
+  font-weight: 600;
+  letter-spacing: -0.6px;
+  margin: 16px 0;
+}
+#studio-setup h3 {
+  font-size: 14px;
+  margin: 12px 0 2px;
+}
+#studio-setup p {
+  color: #adb8ca;
+  line-height: 1.65;
+  margin: 4px 0 14px;
+  overflow-wrap: anywhere;
+}
+#studio-setup article {
+  overflow-y: auto;
+  flex: 1;
+  padding: 0 10px 8px 0;
+}
+#studio-setup article > button {
+  margin: 5px 0;
+}
+#studio-setup .startChoices,
+#studio-setup footer {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin: 22px 0;
+}
+#studio-setup .startChoices button {
+  flex: 1;
+}
+#studio-setup footer {
+  margin: 14px 0 0;
+  padding-top: 19px;
+  border-top: 1px solid #343943;
+}
+#studio-setup footer span {
+  flex: 1;
+}
+#studio-setup .startNext {
+  background: #96c5ff;
+  color: #0c2a4d;
+  font-weight: 650;
+}

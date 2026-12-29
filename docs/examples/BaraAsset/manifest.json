@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "exchangeId": "example",
+  "assetId": "news",
+  "assetName": "Newssue",
+  "assetType": "design",
+  "sourceApplication": "BARA STUDIO",
+  "sourceApplicationVersion": "0.10.0",
+  "sourceDocumentId": "Newssue-56",
+  "sourceRevision": "2",
+  "createdAt": "2026-12-28T00:00:00.000Z",
+  "modifiedAt": "2026-12-28T00:05:00.000Z",
+  "width": 1920,
+  "height": 1080,
+  "pixelRatio": 1,
+  "colorSpace": "sRGB",
+  "alphaMode": "straight",
+  "layers": [
+    {
+      "layerId": "badge",
+      "parentId": null,
+      "name": "Logo",
+      "type": "image",
+      "file": "layers/badge.png",
+      "order": 0,
+      "visible": true,
+      "locked": false,
+      "opacity": 1,
+      "blendMode": "normal",
+      "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 1920,
+        "height": 1080
+      },
+      "mask": "layers/mask.png",
+      "effects": []
+    },
+    {
+      "layerId": "figure",
+      "parentId": null,
+      "name": "Graph",
+      "type": "image",
+      "file": "layers/figure.png",
+      "order": 1,
+      "visible": true,
+      "locked": false,
+      "opacity": 1,
+      "blendMode": "normal",
+      "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 1920,
+        "height": 1080
+      },
+      "effects": []
+    }
+  ],
+  "artboards": [],
+  "dependencies": [],
+  "checksums": {
+    "layers/badge.png": "888614667a9b1483731c6620b17ab264f18f612434b277bd0c9bcd8ed891184d",
+    "layers/figure.png": "6c4eac2b3ffebc0559e2f44b2b45f411ead92b839ba22f197de09655da43e9bc",
+    "layers/mask.png": "ac96909cb187a361792180d0b80e28564b20353493191170304f1db65966623c"
+  },
+  "metadata": {}
+}

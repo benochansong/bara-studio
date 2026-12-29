@@ -1,0 +1,221 @@
+.st {
+  grid-column: 1/-1;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-height: 0;
+  min-width: 0;
+  background: #141517;
+  padding: 9px;
+  color: #f5f5f5;
+  font-size: 13px;
+  overflow: auto;
+}
+.st .st-grid {
+  min-height: 285px;
+  flex: 1;
+  display: grid;
+  grid-template-columns: minmax(180px, 16%) minmax(280px, 1fr) minmax(290px, 25%);
+  gap: 8px;
+  overflow: auto;
+}
+.st .st-panel,
+.st .st-grid > aside {
+  display: block;
+  overflow: auto;
+  padding: 12px 14px;
+  background: #1c1d21;
+  border-radius: 7px;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.st .st-panel {
+  flex: 1;
+  min-height: 0;
+}
+.st .st-row,
+.st .st-source {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  align-items: center;
+  margin-block: 4px;
+}
+.st .st-row > * {
+  min-width: 0;
+}
+.st .st-source button {
+  border: 0;
+  background: transparent;
+  color: #91b9ff;
+  padding: 1px;
+  text-align: left;
+  height: auto;
+  white-space: normal;
+}
+.st .st-search > input {
+  flex: 1;
+  min-width: 175px;
+}
+.st .st-search > select {
+  max-width: 26%;
+}
+.st .st-row > label {
+  width: auto;
+}
+.st label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin: 6px 0;
+  font-size: 12px;
+  color: #d7dae1;
+  overflow-wrap: anywhere;
+}
+.st label :is(input:not([type='checkbox']), select) {
+  min-width: 0;
+  flex: 1;
+}
+.st input[type='number'] {
+  width: 76px;
+}
+.st input[type='checkbox'] {
+  accent-color: #4285ff;
+  width: 14px;
+  height: 14px;
+  margin: 0;
+}
+.st input,
+.st select,
+.st button {
+  max-width: 100%;
+}
+.st button.st-main {
+  background: #285faf;
+  color: #fff;
+  border: 1px solid #4285ff;
+}
+.st .st-results,
+.st .st-counters {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(205px, 100%), 1fr));
+  gap: 10px;
+  margin-top: 12px;
+}
+.st .st-Large,
+.st .st-Compare {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.st .st-Compact,
+.st .st-counters {
+  grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+}
+.st .st-List {
+  display: block;
+}
+.st .st-List .st-card {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.st .st-List .st-card img {
+  max-width: 120px;
+}
+.st section,
+.st .st-counters > div {
+  display: block;
+  height: auto;
+  padding: 9px;
+  background: #24262c;
+  border-radius: 6px;
+  margin-bottom: 6px;
+  min-width: 0;
+}
+.st .st-card > button {
+  display: block;
+  white-space: normal;
+  overflow: hidden;
+  text-align: left;
+  padding: 5px;
+  width: 100%;
+  height: auto;
+}
+.st .st-card b {
+  display: block;
+  text-overflow: ellipsis;
+  overflow: hidden;
+  white-space: nowrap;
+}
+.st img,
+.st video {
+  display: block;
+  object-fit: contain;
+  width: 100%;
+  max-height: 35vh;
+  background: #101114;
+  border-radius: 4px;
+}
+.st .st-card img {
+  aspect-ratio: 16/9;
+  margin-bottom: 6px;
+}
+.st .st-full {
+  position: fixed;
+  inset: 0;
+  z-index: 90;
+  background: #121317eb;
+  display: grid;
+  place-items: center;
+}
+.st .st-full img {
+  max-height: 96vh;
+}
+.st progress {
+  display: block;
+  width: 100%;
+  accent-color: #42b883;
+}
+.st h3 {
+  margin: 10px 0;
+  font-size: 14px;
+}
+.st summary {
+  cursor: pointer;
+  color: #93baff;
+  padding: 8px 0;
+}
+.st .st-warn {
+  color: #f5b942;
+}
+.st small {
+  color: #b6bdc9;
+}
+.st .st-counters b {
+  display: block;
+  font-size: 17px;
+}
+.st .st-foot {
+  justify-content: space-between;
+  min-height: 20px;
+}
+.st .st-foot button {
+  color: #ff9095;
+}
+
+.st .st-row > label select {
+  width: auto;
+  min-width: 106px;
+}
+.st .st-grid > aside > label {
+  justify-content: flex-start;
+}
+.st .st-grid > aside > small {
+  display: block;
+  margin-block: 5px;
+}
+.st .st-grid > aside video {
+  margin-block: 10px;
+}
+.st .st-grid > aside .st-row button {
+  flex-shrink: 0;
+}

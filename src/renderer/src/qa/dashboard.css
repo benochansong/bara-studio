@@ -1,0 +1,55 @@
+.prefs:has(.qa-dash) {
+  grid-template-columns: 142px minmax(0, 1fr);
+}
+.qa-dash {
+  font-size: 12px;
+  line-height: 1.5;
+  max-height: min(57vh, 580px);
+  overflow: auto;
+  padding-right: 8px;
+  overflow-wrap: anywhere;
+}
+.qa-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin-bottom: 8px;
+}
+.qa-controls button {
+  border: 1px solid var(--border-main);
+  border-radius: 5px;
+  padding: 4px 7px;
+  color: inherit;
+  background: #ffffff0a;
+}
+.qa-controls button:hover:enabled {
+  background: #58bcff26;
+  cursor: pointer;
+}
+.qa-dash dl {
+  display: grid;
+  grid-template-columns: 108px minmax(0, 1fr);
+  gap: 5px;
+  margin: 8px 0;
+}
+.qa-dash dt {
+  color: #b3c4d5;
+}
+.qa-dash dd {
+  margin: 0;
+}
+.qa-dash h4 {
+  border-bottom: 1px solid var(--border-main);
+  margin: 12px 0 5px;
+  padding-bottom: 4px;
+}
+.qa-dash [data-state='ready'] {
+  color: #70dfba;
+}
+.qa-dash [data-state='error'] {
+  color: #ff9f9f;
+}
+.qa-dash [data-state='limited'],
+.qa-dash [data-state='setup'] {
+  color: #f6cb82;
+}

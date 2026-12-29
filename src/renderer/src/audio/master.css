@@ -1,0 +1,59 @@
+.master-report {
+  padding: 9px;
+  background: #141517;
+  border: 1px solid #34383f;
+  border-radius: 5px;
+  font-size: 11px;
+  font-variant-numeric: tabular-nums;
+  margin-block: 8px;
+}
+.master-report b {
+  display: block;
+  font-size: 13px;
+  color: #f5f5f5;
+}
+.master-report dl > div {
+  display: flex;
+  justify-content: space-between;
+  gap: 5px;
+  margin-block: 4px;
+  flex-wrap: wrap;
+}
+.master-report dt {
+  color: #a0a0a0;
+}
+.master-report dd {
+  margin: 0;
+}
+.master-report svg {
+  display: block;
+  width: 100%;
+  height: 68px;
+  margin-block: 5px;
+}
+.master-report polyline {
+  fill: none;
+  vector-effect: non-scaling-stroke;
+  stroke-width: 1.35;
+}
+.master-peaks {
+  max-height: 90px;
+  overflow: auto;
+  color: #f5b942;
+}
+.master-controls {
+  display: flex;
+  gap: 4px;
+  flex-wrap: wrap;
+  margin: 6px 0;
+}
+.master-controls button {
+  flex-grow: 1;
+}
+.aud-fields .master-apply {
+  background: #285dbd;
+  color: white;
+}
+.aud-fields .master-warning {
+  color: #f5b942;
+}

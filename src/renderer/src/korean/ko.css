@@ -1,0 +1,76 @@
+.voice .ko-pane {
+  margin: 8px 0;
+  border-left: 3px solid #38bdf8;
+  padding-left: 9px;
+}
+.voice .k-inspect {
+  margin: 8px 0;
+}
+.voice .k-tokens {
+  white-space: pre-wrap;
+  line-height: 2.3;
+}
+.voice .k-tokens button {
+  padding: 2px 4px;
+  border-color: transparent;
+}
+.voice .k-tokens [data-kind='Custom'] {
+  color: #cd99ff;
+}
+.voice .k-tokens :is([data-kind='Industry'], [data-kind='Brand'], [data-kind='Technology']) {
+  color: #63e0aa;
+}
+.voice
+  .k-tokens
+  :is(
+    [data-kind='Number'],
+    [data-kind='Currency'],
+    [data-kind='Unit'],
+    [data-kind='Percentage'],
+    [data-kind='Counter']
+  ) {
+  color: #facc15;
+}
+.voice .k-results {
+  max-height: 146px;
+  overflow: auto;
+}
+.voice .k-results button {
+  font-size: 12px;
+  margin: 2px;
+}
+.voice .k-spoken {
+  color: #68ceff;
+  padding: 8px 2px;
+  font-size: 15px;
+  overflow-wrap: anywhere;
+}
+
+.voice .k-row {
+  position: absolute;
+  inset-inline: 0;
+  display: flex;
+  align-items: center;
+  min-width: 0;
+}
+.voice .k-row .v-line {
+  flex-wrap: nowrap;
+  width: 100%;
+  margin: 0;
+}
+.voice .k-row button:first-child {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  min-width: 0;
+  max-width: 100%;
+}
+.voice .k-row :is(small, button:not(:first-child)) {
+  flex: none;
+}
+.voice .k-fault {
+  color: #ff9494;
+}
+.voice .k-warning {
+  color: #ffc566;
+}

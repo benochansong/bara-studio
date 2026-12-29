@@ -1,0 +1,167 @@
+.writer {
+  grid-column: 1/-1;
+  display: grid;
+  grid-template-columns: var(--side) minmax(320px, 1fr) var(--side);
+  grid-template-rows: auto minmax(0, 1fr) auto;
+  min-height: 0;
+  gap: 2px;
+  overflow: auto;
+  color: #f5f5f5;
+}
+.writer :is(fieldset, article, section) {
+  margin: 0;
+  min-width: 0;
+  border: 0;
+  padding: 0;
+}
+.writer > .writer-left,
+.writer > .writer-right,
+.writer > .writer-body,
+.writer-head,
+.writer-foot {
+  min-height: 0;
+  overflow: auto;
+  background: #1c1d21;
+  padding: 12px 15px;
+  overflow-wrap: anywhere;
+}
+.writer-head,
+.writer-foot {
+  grid-column: 1/-1;
+  padding: 6px 15px;
+}
+.writer > .writer-body {
+  background: #141517;
+  padding: 14px 20px;
+  scroll-padding: 72px;
+}
+.writer.focus > .writer-body {
+  grid-column: 1/-1;
+  padding: 14px 10%;
+}
+.writer.focus > :is(.writer-left, .writer-right) {
+  display: none;
+}
+.writer .stack {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+}
+.writer .stack :is(select, input:not([type='checkbox'])) {
+  width: 100%;
+  max-width: 100%;
+}
+.writer small,
+.writer pre {
+  white-space: pre-wrap;
+  display: block;
+  color: #b2bdcd;
+  user-select: text;
+}
+.writer details {
+  margin: 9px 0;
+}
+.writer summary {
+  cursor: pointer;
+  color: #cddcf7;
+  padding: 6px 0;
+}
+.writer .chapter > summary {
+  font-size: 14px;
+  font-weight: 600;
+}
+.writer .chapter > summary span {
+  float: right;
+  font-variant-numeric: tabular-nums;
+}
+.writer .chapter,
+.writer article,
+.writer .writer-empty {
+  border: 1px solid #34383f;
+  border-radius: 8px;
+  background: #1c1d21;
+  margin: 12px 0;
+  padding: 12px;
+}
+.writer .writer-empty {
+  padding: 36px 20px;
+  text-align: center;
+}
+.writer .writer-para {
+  padding: 9px 0;
+  border-top: 1px solid #393c43;
+}
+.writer .writer-line {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 44px;
+  align-items: center;
+  gap: 4px;
+}
+.writer .writer-line section {
+  grid-column: 1/-1;
+}
+.writer .writer-line textarea {
+  font-size: var(--font);
+  line-height: var(--line);
+  border: 1px solid transparent;
+  background: #191a1e;
+  padding: 8px;
+  field-sizing: content;
+}
+.writer.contrast .writer-line textarea {
+  background: black;
+  color: white;
+}
+.writer .writer-line textarea:focus,
+.writer [data-current='true'] {
+  border-color: #4285ff;
+}
+.writer .time {
+  font-size: 19px;
+  font-variant-numeric: tabular-nums;
+}
+.writer .warn,
+.writer del {
+  color: #f5b942;
+}
+.writer .ok,
+.writer ins {
+  color: #42b883;
+}
+.writer ins,
+.writer del {
+  display: block;
+}
+.writer .chapter-track {
+  display: flex;
+  gap: 2px;
+}
+.writer .chapter-track button {
+  padding: 0;
+  overflow: hidden;
+  background: #254778;
+  font-size: 11px;
+}
+.writer .sticky {
+  position: sticky;
+  top: -14px;
+  z-index: 1;
+  background: #141517;
+  padding: 5px 0;
+}
+.writer .writer-left .ai-row label input[type='number'] {
+  max-width: none;
+  width: 64px;
+  flex: 0 0 64px;
+}
+.writer-left .ai-row label {
+  max-width: 46%;
+}
+.writer button:disabled {
+  opacity: 0.55;
+}
+.writer input[type='number'] {
+  width: 76px;
+}
+.writer .ai-row > label {
+  min-width: 0;
+}

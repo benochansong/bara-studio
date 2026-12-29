@@ -1,0 +1,24 @@
+.cues {
+  padding: 12px;
+  overflow: auto;
+  color: #daddf1;
+}
+.cues > div {
+  display: grid;
+  grid-template-columns: 120px 1fr;
+  border-top: 1px solid #2a3038;
+  padding: 10px 4px;
+  line-height: 1.65;
+  white-space: pre-wrap;
+  user-select: text;
+  overflow-wrap: anywhere;
+}
+.cues time {
+  font:
+    12px Consolas,
+    monospace;
+  color: #80aef8;
+}
+.cues label {
+  margin-bottom: 8px;
+}

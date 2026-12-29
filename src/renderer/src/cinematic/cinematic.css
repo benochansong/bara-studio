@@ -1,0 +1,363 @@
+dialog.cc {
+  background: #141517;
+  color: #fff;
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  border: 0;
+  padding: 0;
+  font:
+    12px/1.35 'Segoe UI',
+    'Malgun Gothic',
+    sans-serif;
+  color-scheme: dark;
+}
+.cc[open] {
+  display: grid;
+  grid-template-columns: clamp(207px, 18vw, 306px) minmax(345px, 1fr) clamp(252px, 21vw, 354px);
+  grid-template-rows: 46px minmax(345px, 1fr) auto;
+  gap: 1px;
+  overflow: auto;
+}
+.cc * {
+  box-sizing: border-box;
+  scrollbar-color: #444957 transparent;
+  scrollbar-width: thin;
+}
+.cc header,
+.cc footer {
+  grid-column: 1/-1;
+  padding: 8px 14px;
+  background: #1c1d21;
+}
+.cc header strong {
+  font-size: 15px;
+  letter-spacing: -0.3px;
+}
+.cc header > svg {
+  color: #7cabff;
+}
+.cc header select {
+  width: min(31vw, 420px);
+}
+.cc .cc-bar {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  flex-wrap: wrap;
+}
+.cc .cc-fill {
+  flex: 1;
+}
+.cc :is(button, select, input) {
+  border: 1px solid #373b44;
+  border-radius: 5px;
+  background: #292c33;
+  min-width: 0;
+  max-width: 100%;
+  padding: 5px 8px;
+  font: inherit;
+  color: inherit;
+}
+.cc button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  cursor: pointer;
+  white-space: normal;
+  height: auto;
+  min-height: 27px;
+}
+.cc button:hover:enabled {
+  background: #393f4a;
+}
+.cc button:disabled {
+  opacity: 0.42;
+  cursor: default;
+}
+.cc button[aria-pressed='true'] {
+  background: #203e6b;
+  border-color: #4285ff;
+  color: #e6efff;
+}
+.cc .cc-apply {
+  background: #286de8;
+  border-color: #4285ff;
+  font-weight: 600;
+}
+.cc button svg,
+.cc header svg {
+  width: 15px;
+  height: 15px;
+}
+.cc aside {
+  min-height: 0;
+  background: #1c1d21;
+  padding: 10px;
+  overflow: auto;
+  min-width: 0;
+}
+.cc aside > * {
+  margin-bottom: 10px;
+}
+.cc .cc-tabs {
+  margin-bottom: 10px;
+  position: sticky;
+  top: -10px;
+  background: #1c1d21;
+  z-index: 1;
+  padding: 5px 0;
+}
+.cc aside > select,
+.cc input[type='range'] {
+  width: 100%;
+  accent-color: #4285ff;
+}
+.cc aside label,
+.cc h3 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 5px;
+  margin: 6px 0;
+}
+.cc label,
+.cc p,
+.cc span {
+  color: #a0a4ae;
+}
+.cc :is(select, input) {
+  color: #f4f5fa;
+  background: #15161a;
+}
+.cc aside label select {
+  max-width: 61%;
+  text-overflow: ellipsis;
+}
+.cc input[type='range'] {
+  padding: 0;
+  width: auto;
+}
+.cc input[type='number'] {
+  width: 75px;
+  font-variant-numeric: tabular-nums;
+}
+.cc h3 {
+  font-size: 13px;
+  margin-bottom: 14px;
+}
+.cc .cc-box,
+.cc .cc-advice {
+  border-radius: 6px;
+  padding: 9px;
+  margin: 6px 0;
+  background: #232832;
+}
+.cc p {
+  margin: 5px 0;
+  line-height: 1.55;
+}
+.cc fieldset {
+  min-width: 0;
+  border: 0;
+  padding: 0;
+  margin: 0;
+}
+.cc details {
+  padding: 10px 0;
+  border-top: 1px solid #34373d;
+}
+.cc summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+.cc details[open] > summary {
+  margin-bottom: 10px;
+}
+.cc .cc-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 7px;
+}
+.cc .cc-card {
+  position: relative;
+}
+.cc .cc-card button:first-child {
+  flex-direction: column;
+  font-size: 11px;
+  padding: 6px 2px;
+  width: 100%;
+  height: 100%;
+  justify-content: flex-start;
+}
+.cc .cc-card button:first-child svg {
+  width: 95%;
+  height: 46px;
+  background: #191b20;
+}
+.cc .cc-card button:last-child {
+  position: absolute;
+  top: 5px;
+  right: 4px;
+  background: transparent;
+  color: #9ca6b5;
+  border: 0;
+  min-height: 18px;
+  padding: 2px;
+}
+.cc .cc-card button:last-child[aria-pressed='true'] {
+  color: #ffcf7c;
+}
+.cc .cc-scene {
+  display: block;
+  text-align: left;
+  width: 100%;
+  overflow: hidden;
+}
+.cc .cc-scene span {
+  display: block;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  overflow: hidden;
+}
+.cc .cc-scene img {
+  float: left;
+  width: 46px;
+  height: 40px;
+  object-fit: cover;
+  margin-right: 7px;
+}
+.cc main {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  gap: 6px;
+  padding: 8px;
+  background: #141517;
+  overflow: auto;
+}
+.cc .cc-monitor {
+  flex: 1;
+  display: grid;
+  grid-template-rows: auto minmax(90px, 1fr) auto auto;
+  gap: 5px;
+}
+.cc .cc-stage {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #0b0c0e;
+  overflow: hidden;
+  container-type: size;
+  min-height: 90px;
+}
+.cc .cc-stage > div:not(.cc-frame) {
+  flex: 1;
+  display: grid;
+  place-items: center;
+}
+.cc .cc-frame {
+  position: relative;
+  overflow: hidden;
+  max-height: 100%;
+}
+.cc .cc-frame :is(canvas, svg),
+.cc .cc-split {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  touch-action: none;
+}
+.cc .cc-split {
+  clip-path: inset(0 50% 0 0);
+}
+.cc .cc-frame svg {
+  cursor: crosshair;
+  pointer-events: auto;
+}
+.cc .cc-frame circle {
+  cursor: grab;
+}
+.cc .cc-guide,
+.cc .cc-motion,
+.cc .cc-subject,
+.cc .cc-graph polyline {
+  vector-effect: non-scaling-stroke;
+  stroke: #ffffff54;
+  stroke-width: 1;
+  fill: none;
+}
+.cc .cc-motion {
+  stroke: #82b6ff;
+  stroke-width: 2;
+}
+.cc .cc-subject {
+  stroke: #6eecd2;
+  stroke-width: 3;
+  fill: #5affe41c;
+}
+.cc .cc-risk {
+  display: block;
+  text-align: left;
+  margin-top: 4px;
+  width: 100%;
+  color: #ffc979;
+}
+.cc .cc-risk.Info {
+  color: #a1c2f8;
+}
+.cc .cc-status {
+  background: #202329;
+  color: #b6c9e7;
+  padding: 5px 8px;
+}
+.cc .cc-time {
+  max-height: 26vh;
+  overflow: auto;
+}
+.cc .cc-time input {
+  width: 62px;
+  padding: 3px;
+}
+.cc .cc-graph {
+  position: relative;
+  height: clamp(35px, 7vh, 85px);
+  background: repeating-linear-gradient(90deg, #14161b 0 79px, #292d38 80px);
+  margin: 8px;
+  cursor: crosshair;
+}
+.cc .cc-graph svg {
+  width: 100%;
+  height: 100%;
+}
+.cc .cc-graph i {
+  height: 100%;
+  width: 1px;
+  background: #fff;
+  position: absolute;
+  top: 0;
+  pointer-events: none;
+}
+.cc .cc-graph button {
+  background: #81899c;
+  border: none;
+  border-radius: 1px;
+  position: absolute;
+  transform: rotate(45deg);
+  top: 45%;
+  width: 10px;
+  height: 10px;
+  min-height: 10px;
+  min-width: 10px;
+  padding: 0;
+  margin-left: -5px;
+}
+.cc .cc-graph button.active {
+  background: #4285ff;
+}

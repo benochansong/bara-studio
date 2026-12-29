@@ -1,0 +1,130 @@
+.rs {
+  display: grid;
+  grid-column: 1/-1;
+  grid-template-columns: clamp(175px, 19%, 272px) minmax(360px, 1fr) clamp(224px, 23%, 340px);
+  grid-template-rows: auto minmax(0, 1fr) auto;
+  min-height: 0;
+  gap: 1px;
+  background: #141517;
+  overflow: auto;
+}
+.rs .bar,
+.rs > button,
+.rs-step {
+  grid-column: 1/-1;
+  padding: 7px 14px;
+  background: #1c1d21;
+}
+.rs > button {
+  align-self: start;
+  justify-self: start;
+  margin: 26px;
+}
+.rs > fieldset {
+  min-width: 0;
+  overflow: auto;
+  overflow-wrap: anywhere;
+  margin: 0;
+  border: none;
+  background: #1c1d21;
+  padding: 14px;
+}
+.rs > .rs-main {
+  padding: 18px 24px;
+  background: #191a1e;
+}
+.rs article {
+  border-top: 1px solid #383b42;
+  margin-top: 12px;
+  padding: 12px 0;
+}
+.rs small,
+.rs label,
+.rs summary {
+  display: block;
+  color: #b1bbcb;
+  font-size: 12px;
+  margin: 5px 0;
+}
+.rs summary {
+  cursor: pointer;
+  color: #accbff;
+}
+.rs input:not([type='checkbox']),
+.rs select,
+.rs textarea {
+  width: 100%;
+}
+.rs .ai-row :is(input, select) {
+  flex: 1;
+  width: auto;
+  min-width: 88px;
+}
+.rs .rs-fields {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(145px, 1fr));
+  gap: 0 12px;
+}
+.rs strong,
+.rs .warn {
+  color: #f5b942;
+}
+.rs pre {
+  white-space: pre-wrap;
+  line-height: 1.8;
+  font: inherit;
+}
+.rs mark {
+  color: #f5f5f5;
+  background: #21487b;
+}
+.rs .rs-raster {
+  overflow: auto;
+  max-height: 34vh;
+}
+.rs td {
+  min-width: 112px;
+}
+.rs button {
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+.rs .ai-link {
+  display: block;
+  width: 100%;
+  line-height: 1.6;
+  white-space: pre-wrap;
+}
+.rs [aria-pressed='true'] {
+  background: #203b63;
+  border-color: #4285ff;
+}
+.rs .primary {
+  background: #215fbf;
+  border-color: #4285ff;
+}
+.rs-step {
+  flex-basis: 100%;
+}
+
+.rs.rs-start {
+  display: grid;
+  place-items: center;
+  grid-template: 1fr/1fr;
+  background: #191a1e;
+}
+.rs-start section {
+  max-width: 540px;
+  padding: 32px;
+}
+.rs-start section h2 {
+  font-size: 22px;
+}
+.rs-start section p {
+  color: #b1bbcb;
+}
+.rs-start section button {
+  padding: 8px 16px;
+  background: #215fbf;
+  border-color: #4285ff;
+}

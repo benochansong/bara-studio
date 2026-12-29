@@ -1,0 +1,296 @@
+.space {
+  display: grid;
+  grid-template-columns: clamp(190px, 18vw, 265px) minmax(410px, 1fr) clamp(294px, 24vw, 388px);
+  grid-template-rows: auto minmax(0, 1fr);
+  gap: 5px;
+  padding: 5px;
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+  color: #f4f4f5;
+  background: #141517;
+}
+.space .row,
+.flow,
+.stats,
+.top,
+.item,
+.knobs {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  flex-wrap: wrap;
+}
+.top {
+  grid-column: 1/-1;
+  padding: 4px 8px;
+  background: #24262b;
+  gap: 9px;
+}
+.top select:first-child {
+  color: #a9caff;
+  max-width: 300px;
+  font-weight: 600;
+}
+.library,
+.middle,
+.side {
+  background: #1c1d21;
+  border: 1px solid #2e3036;
+  border-radius: 6px;
+  overflow: auto;
+  padding: 10px;
+  min-width: 0;
+  scrollbar-width: thin;
+}
+.space small,
+.space span,
+.space summary {
+  color: #a1a1aa;
+  font-size: 11px;
+  font-variant-numeric: tabular-nums;
+}
+.space summary {
+  cursor: pointer;
+}
+.space h4 {
+  font-size: 11px;
+  letter-spacing: 0.06em;
+  color: #a3b7d9;
+  margin: 12px 0 5px;
+}
+.library > input,
+.side > select {
+  width: 100%;
+  margin: 5px 0;
+}
+.library .item {
+  gap: 0;
+  flex-wrap: nowrap;
+}
+.library .item button {
+  background: transparent;
+  justify-content: flex-start;
+  text-align: left;
+  border: 0;
+  min-height: 27px;
+}
+.library .item button:hover {
+  background: #2a3445;
+}
+.library .item button:first-child {
+  flex: 1;
+}
+.space .row {
+  margin: 5px 0;
+}
+.space .row input[type='number'] {
+  width: 59px;
+}
+.space input[type='range'] {
+  border: 0;
+  flex: 1;
+  min-height: 12px;
+  background: linear-gradient(#414956, #414956) center / 100% 4px no-repeat;
+  accent-color: #4285ff;
+  padding: 0;
+}
+.space .flow {
+  background: #141517;
+  min-height: 42px;
+  padding: 6px;
+  border-radius: 5px;
+  margin: 9px 0;
+}
+.space .flow button {
+  border-left: 2px solid #4285ff;
+}
+.space .flow button[data-family='4'] {
+  border-left-color: #a855f7;
+}
+.space .flow button[data-family='5'] {
+  border-left-color: #06b6d4;
+}
+.space .flow button[data-family='limit'] {
+  border-left-color: #ef4444;
+}
+.space .screen {
+  background: #111317;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #30343a;
+}
+.screen canvas {
+  display: block;
+  width: 100%;
+  cursor: crosshair;
+}
+.space .plot {
+  display: block;
+  width: calc(100% - 54px);
+  margin: 14px 20px 23px 34px;
+  overflow: visible;
+  touch-action: none;
+}
+.space .plot text {
+  font-size: 13px;
+  fill: #a1a1aa;
+}
+.space .plot circle {
+  cursor: move;
+}
+.space .wave {
+  width: 100%;
+  height: clamp(48px, 7.5vh, 82px);
+  background: #131518;
+  cursor: crosshair;
+  display: block;
+}
+.space .stats {
+  padding: 6px 0;
+  justify-content: space-between;
+  gap: 8px;
+}
+.stats span {
+  font-size: 12px;
+  color: #c6cedc;
+}
+.space fieldset {
+  min-width: 0;
+  padding: 0;
+  margin: 0;
+  border: none;
+}
+.side .row {
+  justify-content: space-between;
+}
+.side label {
+  justify-content: space-between;
+  margin: 6px 0;
+}
+.space .field {
+  display: grid;
+  grid-template-columns: minmax(64px, 1fr) 1.2fr 68px 27px;
+  align-items: center;
+  gap: 4px;
+  margin: 5px 0;
+}
+.field span {
+  color: #d4d8de;
+}
+.knobs {
+  justify-content: space-evenly;
+  background: #24262b;
+  border-radius: 7px;
+  margin: 9px 0;
+  padding: 9px 4px;
+}
+.knob {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  align-items: center;
+  color: #a1a1aa;
+}
+.space .knob button {
+  border-radius: 50%;
+  width: 38px;
+  height: 38px;
+  border: 2px solid #484e57;
+  box-shadow: 0 2px 5px #111;
+  cursor: ns-resize;
+  touch-action: none;
+  background: #30343a;
+}
+.knob button:before {
+  content: '';
+  background: #70a5ff;
+  border-radius: 2px;
+  height: 11px;
+  width: 3px;
+  position: absolute;
+  top: 2px;
+}
+.space .knob input {
+  width: 61px;
+  text-align: center;
+}
+.space .meters {
+  background: #141517;
+  border-radius: 5px;
+  padding: 4px 8px;
+  margin: 7px 0;
+  font-variant-numeric: tabular-nums;
+}
+.meters meter {
+  flex: 1;
+  height: 12px;
+}
+.meters meter::-webkit-meter-optimum-value {
+  background: #22c55e;
+}
+.meters label:last-child meter::-webkit-meter-optimum-value {
+  background: #f59e0b;
+}
+.monitor {
+  margin-top: 12px;
+  height: clamp(128px, 23vh, 255px);
+  display: grid;
+  grid-template: minmax(0, 1fr) / minmax(0, 1fr);
+  overflow: hidden;
+}
+.graphic {
+  display: flex;
+  gap: 3px;
+  overflow: auto;
+  padding: 6px 0;
+  justify-content: space-between;
+}
+.graphic div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 34px;
+  flex-shrink: 0;
+}
+.space .graphic input {
+  writing-mode: vertical-lr;
+  direction: rtl;
+  min-height: 132px;
+  background-size: 4px 100%;
+  width: 18px;
+}
+.plan {
+  background: #19304a;
+  padding: 8px;
+  border-radius: 6px;
+  max-height: 145px;
+  overflow: auto;
+}
+.plan button:first-of-type {
+  background: #275dbd;
+}
+.space button:disabled {
+  cursor: default;
+}
+@media (max-width: 1180px) {
+  .space {
+    grid-template-columns: 185px minmax(365px, 1fr) 285px;
+  }
+  .middle,
+  .side,
+  .library {
+    padding: 6px;
+  }
+}
+
+.space .plot,
+.space .plot circle,
+.space .wave {
+  pointer-events: all;
+}
+.space .plot path,
+.space .plot text,
+.space .wave path {
+  pointer-events: none;
+}

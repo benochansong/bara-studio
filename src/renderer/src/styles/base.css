@@ -1,0 +1,487 @@
+:root {
+  --bg-main: #141517;
+  --bg-panel: #1c1d21;
+  --bg-panel-secondary: #24262b;
+  --bg-hover: #2d3037;
+  --bg-active: #294b80;
+  --border-main: #34373e;
+  --border-light: #414550;
+  --text-primary: #f4f4f5;
+  --text-secondary: #a1a1aa;
+  --text-muted: #747b87;
+  --accent-primary: #4285ff;
+  --accent-hover: #639bff;
+  --accent-success: #22c55e;
+  --accent-warning: #f5a623;
+  --accent-danger: #ef5350;
+  color-scheme: dark;
+  font:
+    13px 'Segoe UI',
+    'Segoe UI Variable',
+    'Malgun Gothic',
+    sans-serif;
+  color: var(--text-primary);
+  background: var(--bg-main);
+  user-select: none;
+  accent-color: var(--accent-primary);
+}
+* {
+  box-sizing: border-box;
+}
+body,
+html,
+#root,
+#studio {
+  height: 100%;
+  margin: 0;
+  overflow: hidden;
+}
+#studio,
+main,
+.editor {
+  display: flex;
+  flex-direction: column;
+}
+main,
+.editor,
+.editor > section,
+main > section {
+  flex: 1;
+  min-height: 0;
+}
+main {
+  padding: 4px;
+}
+main section {
+  background: var(--bg-panel);
+  border-radius: 3px;
+  min-width: 0;
+}
+.panels {
+  display: flex;
+  min-height: 0;
+  flex: 1;
+}
+.panels > div:not(.split) {
+  display: grid;
+  min-width: 0;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: minmax(0, 1fr);
+}
+.split {
+  flex: none;
+  width: 4px;
+  cursor: col-resize;
+  touch-action: none;
+  position: relative;
+  z-index: 10;
+}
+.split.row {
+  width: 100%;
+  height: 4px;
+  cursor: row-resize;
+}
+.split:before {
+  content: '';
+  position: absolute;
+  inset: 0 -2px;
+}
+.split.row:before {
+  inset: -2px 0;
+}
+.split:hover,
+.split:active {
+  background: var(--accent-primary);
+}
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+button {
+  border: none;
+  background: none;
+  cursor: pointer;
+  padding: 0;
+}
+button:disabled,
+fieldset:disabled button {
+  cursor: default;
+  color: var(--text-muted);
+}
+:focus-visible {
+  outline: 1px solid var(--accent-hover);
+  outline-offset: -1px;
+}
+button:focus:not(:focus-visible) {
+  outline: 0;
+}
+svg {
+  flex: none;
+  display: block;
+  pointer-events: none;
+}
+.lucide {
+  stroke-width: 1.75;
+}
+.lucide[width='24'] {
+  width: 16px;
+  height: 16px;
+}
+.btn,
+.inline,
+.panelHeading,
+.brand,
+.actions,
+.field,
+.shortcut,
+dialog header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.btn {
+  justify-content: center;
+  height: 28px;
+  min-width: 26px;
+  padding: 0 6px;
+  flex: none;
+  border-radius: 4px;
+  color: #b7bfcc;
+}
+.btn:hover:not(:disabled) {
+  background: var(--bg-hover);
+  color: white;
+}
+.btn[aria-pressed='true'] {
+  background: var(--bg-active);
+  color: #9ac4ff;
+}
+.btn.primary,
+.btn.secondary {
+  height: 32px;
+  padding: 0 14px;
+  color: white;
+  font-weight: 500;
+  font-size: 12px;
+}
+.btn.primary {
+  background: #3377ee;
+  border: 1px solid #4e8bff;
+}
+.btn.secondary {
+  background: #32353c;
+  border: 1px solid var(--border-light);
+}
+.btn.primary:disabled {
+  opacity: 0.45;
+}
+.btn.primary:hover:not(:disabled) {
+  background: var(--accent-primary);
+}
+.brand {
+  font-weight: 750;
+  letter-spacing: 0.55px;
+  font-size: 14px;
+  color: white;
+  white-space: nowrap;
+}
+.spacer {
+  flex: 1;
+}
+.divider {
+  height: 16px;
+  width: 1px;
+  background: var(--border-main);
+  flex: none;
+}
+.panelHeading {
+  height: 39px;
+  flex: none;
+  border-bottom: 1px solid var(--border-main);
+  padding: 0 9px 0 13px;
+  gap: 4px;
+}
+.panelHeading > svg {
+  color: #aeb6c4;
+  margin-right: 4px;
+}
+h2 {
+  font-size: 13px;
+  font-weight: 600;
+  margin: 0;
+}
+.empty {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: safe center;
+  text-align: center;
+  color: var(--text-secondary);
+  overflow: auto;
+  gap: 10px;
+  padding: 16px;
+}
+.empty > * {
+  flex: none;
+}
+.empty strong {
+  font-size: 13px;
+  font-weight: 500;
+  color: #d0d5df;
+}
+.empty p {
+  margin: 0 0 4px;
+  font-size: 12px;
+  max-width: 190px;
+  line-height: 1.65;
+  overflow-wrap: anywhere;
+  text-wrap: balance;
+}
+main > .empty {
+  background: var(--bg-panel);
+}
+main > .empty p {
+  max-width: 360px;
+}
+input:not([type='range'], [type='checkbox']),
+select,
+textarea {
+  padding: 4px 8px;
+  border-radius: 4px;
+  background: #15171b;
+  border: 1px solid var(--border-main);
+  min-width: 0;
+  color: #e1e6ef;
+}
+input[type='checkbox'] {
+  width: 15px;
+  height: 15px;
+}
+input[type='color'] {
+  height: 30px;
+  width: 76px;
+  padding: 1px !important;
+}
+input[type='number'] {
+  width: 78px;
+}
+input::placeholder {
+  color: #808795;
+}
+select {
+  cursor: pointer;
+}
+input[type='range'] {
+  appearance: none;
+  height: 4px;
+  cursor: pointer;
+  border-radius: 4px;
+  margin: 0;
+  min-width: 0;
+}
+input[type='range']::-webkit-slider-thumb {
+  appearance: none;
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  background: #d7dee9;
+  box-shadow: 0 1px 3px #0005;
+}
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-thumb {
+  background: #484d58;
+  border: 2px solid transparent;
+  border-radius: 5px;
+  background-clip: content-box;
+}
+::-webkit-scrollbar-thumb:hover {
+  background-color: #717886;
+}
+::-webkit-scrollbar-corner {
+  background: var(--bg-main);
+}
+dialog {
+  margin: auto;
+  color: inherit;
+  width: 460px;
+  max-height: 90%;
+  max-width: 94%;
+  padding: 0;
+  border-radius: 9px;
+  border: 1px solid var(--border-light);
+  background: var(--bg-panel-secondary);
+  box-shadow: 0 14px 70px #0009;
+}
+dialog::backdrop {
+  background: #090a0d9c;
+}
+dialog header {
+  justify-content: space-between;
+  border-bottom: 1px solid var(--border-main);
+  padding: 10px 12px 10px 20px;
+  position: sticky;
+  top: 0;
+  background: #23252a;
+  z-index: 2;
+}
+dialog h2 {
+  font-size: 15px;
+}
+.dialogBody {
+  padding: 20px;
+}
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 0;
+  border: 0;
+  min-width: 0;
+  margin: 0;
+}
+.field {
+  justify-content: space-between;
+  color: #cad0dc;
+  font-size: 13px;
+}
+.form > .field > :is(input:not([type='checkbox']), select, textarea) {
+  width: 55%;
+  height: 31px;
+}
+.form > .field > input[type='range'] {
+  height: 4px;
+}
+.actions {
+  justify-content: flex-end;
+  margin-top: 20px;
+}
+.dialogBody p {
+  font-size: 12px;
+  line-height: 1.6;
+  color: #adb6c5;
+  overflow-wrap: anywhere;
+}
+.prefs {
+  display: grid;
+  grid-template-columns: 142px 1fr;
+  gap: 20px;
+  min-height: 260px;
+}
+.prefs aside {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding-right: 12px;
+  border-right: 1px solid var(--border-main);
+}
+.prefs aside button {
+  justify-content: start;
+}
+.prefs .form button {
+  align-self: flex-start;
+}
+dialog:has(.prefs) {
+  width: 600px;
+}
+.shortcut {
+  justify-content: space-between;
+  padding: 6px;
+  border-bottom: 1px solid var(--border-main);
+}
+kbd {
+  font:
+    12px Consolas,
+    monospace;
+  color: #a6afbe;
+}
+.tooltip {
+  position: fixed;
+  max-width: 260px;
+  padding: 6px 9px;
+  font-size: 12px;
+  border: 1px solid #424652;
+  background: #101114;
+  box-shadow: 0 4px 14px #0006;
+  border-radius: 4px;
+  z-index: 1000;
+  pointer-events: none;
+}
+.drop {
+  position: fixed;
+  inset: 10px;
+  background: #162844dd;
+  border: 2px dashed var(--accent-primary);
+  z-index: 100;
+  display: grid;
+  place-content: center;
+  font-size: 20px;
+  pointer-events: none;
+}
+dialog:has(.projectForm) {
+  width: 550px;
+}
+.path {
+  width: 55%;
+  font-size: 12px;
+}
+.path span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  flex: 1;
+  direction: rtl;
+  text-align: left;
+}
+.warn {
+  color: var(--accent-warning);
+}
+.options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  padding-top: 10px;
+  font-size: 12px;
+  border-top: 1px solid var(--border-main);
+}
+.sectionTabs {
+  margin-bottom: 18px;
+}
+.form textarea {
+  min-height: 80px;
+  resize: vertical;
+}
+
+.mediaSpace {
+  display: flex;
+  gap: 4px;
+  min-height: 0;
+  flex: 1;
+}
+.mediaSpace > section:first-child {
+  flex: 1;
+}
+.mediaSpace > section:nth-child(2) {
+  width: 43%;
+}
+.drop {
+  justify-items: center;
+  gap: 14px;
+}
+.drop small {
+  font-size: 13px;
+}
+dialog:has(.projectForm) .form textarea {
+  height: 76px;
+}
+
+html:lang(ko) .empty p {
+  word-break: keep-all;
+}

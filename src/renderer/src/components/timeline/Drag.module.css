@@ -1,0 +1,93 @@
+.tools {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+}
+.tools select {
+  width: auto;
+  max-width: 160px;
+  height: 24px;
+  padding: 1px 3px;
+  font-size: 11px;
+}
+.tools[data-mode='insertMode'] select:first-child {
+  color: #39c987;
+}
+.tools[data-mode='overwriteMode'] select:first-child {
+  color: #f5ad42;
+}
+.overlay {
+  contain: layout paint;
+  will-change: transform;
+  position: absolute;
+  inset: 34px 0 0;
+  z-index: 3;
+  pointer-events: none;
+  overflow: clip;
+}
+.highlight,
+.ghost,
+.impact,
+.snap {
+  position: absolute;
+  overflow: hidden;
+}
+.highlight {
+  width: 100%;
+  background: currentColor;
+  opacity: 0.09;
+}
+.ghost,
+.impact {
+  white-space: nowrap;
+  box-sizing: border-box;
+  border-radius: 4px;
+  font-size: 11px;
+  padding: 4px;
+  line-height: 1.6;
+}
+.ghost {
+  background: rgba(66, 133, 255, 0.45);
+  border: 2px dashed currentColor;
+  text-shadow: 0 1px 3px black;
+}
+.ghost strong {
+  color: white;
+}
+.impact {
+  border: 2px solid #f5ad42;
+  background: repeating-linear-gradient(135deg, #ed9b2855 0 6px, #21100090 6px 12px);
+  color: white;
+}
+.snap {
+  top: 0;
+  height: 100%;
+  width: 2px;
+  background: #39d5f6;
+  box-shadow: 0 0 8px #39d5f6;
+}
+.tip {
+  pointer-events: none;
+  position: fixed;
+  z-index: 2000;
+  max-width: 304px;
+  padding: 7px 12px;
+  font: 11px/1.6 system-ui;
+  background: #141517f5;
+  color: #e4efff;
+  border: 1px solid;
+  border-radius: 5px;
+  box-shadow: 0 6px 22px #0008;
+  font-variant-numeric: tabular-nums;
+}
+.tip div {
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  overflow: hidden;
+}
+.summary {
+  overflow: auto;
+  max-height: 22vh;
+  line-height: 1.8;
+  font-variant-numeric: tabular-nums;
+}

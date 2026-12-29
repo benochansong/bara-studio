@@ -1,0 +1,269 @@
+.scStudio {
+  position: fixed;
+  inset: 0;
+  background: #141517;
+  color: #e7eaf1;
+  display: flex;
+  flex-direction: column;
+  font:
+    12px/1.4 'Segoe UI',
+    'Malgun Gothic',
+    sans-serif;
+  z-index: 4500;
+  --edge: #30343c;
+}
+.scStudio :is(header, footer, .scRibbon, .scMessage, .scRow, .scPlay, .scTop, .scTabs, .scVector) {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+.scStudio :is(header, footer, .scRibbon, .scMessage) {
+  padding: 8px 16px;
+  border-bottom: 1px solid var(--edge);
+  background: #1c1d21;
+  flex-wrap: wrap;
+}
+.scStudio header strong {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 16px;
+  margin-right: 19px;
+}
+.scStudio header strong svg {
+  color: #75afff;
+}
+.scStudio footer,
+.scStudio small {
+  font-size: 11px;
+  color: #acb3c2;
+  overflow-wrap: anywhere;
+}
+.scStudio .scMessage {
+  color: #fcce82;
+  overflow-wrap: anywhere;
+  max-height: 65px;
+  overflow: auto;
+}
+.scStudio :is(button, select, input) {
+  min-height: 27px;
+  font: inherit;
+  color: inherit;
+  background: #25282e;
+  border: 1px solid #363a44;
+  border-radius: 5px;
+  padding: 3px 7px;
+  max-width: 100%;
+  min-width: 0;
+}
+.scStudio button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  cursor: pointer;
+}
+.scStudio :is(button, select):hover:not(:disabled),
+.scStudio button[aria-pressed='true'] {
+  background: #273f65;
+  border-color: #4670ab;
+  color: #dbeaff;
+}
+.scStudio button.scPrimary {
+  background: #335fbe;
+  color: white;
+  border-color: #4285ff;
+}
+.scStudio :disabled {
+  cursor: default;
+  opacity: 0.55;
+}
+.scStudio input[type='number'] {
+  width: 70px;
+}
+.scStudio input[type='range'] {
+  flex: 1;
+  accent-color: #4285ff;
+  padding: 0;
+  border: 0;
+}
+.scStudio input[type='checkbox'] {
+  accent-color: #4285ff;
+  vertical-align: middle;
+  min-height: auto;
+}
+.scStudio main {
+  min-height: 0;
+  position: relative;
+  flex: 1;
+  overflow: hidden;
+  container-type: size;
+  background: #101114;
+}
+.scStudio fieldset {
+  border: 0;
+  margin: 0;
+  padding: 0;
+  min-width: 0;
+}
+.scStudio fieldset:not([hidden]) {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+.scStudio aside {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  background: #1c1d21;
+  padding: 12px;
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  overflow: auto;
+}
+.scStudio aside label {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  flex: 1 0 100%;
+  justify-content: space-between;
+}
+.scStudio aside input[type='range'] {
+  max-height: 30px;
+  min-width: 80px;
+}
+.scStudio h3 {
+  font:
+    600 13px/1.45 'Segoe UI',
+    'Malgun Gothic',
+    sans-serif;
+  margin: 5px 0;
+}
+.scStudio .scLeft {
+  left: 0;
+  border-right: 1px solid var(--edge);
+}
+.scStudio .scRight {
+  right: 0;
+  border-left: 1px solid var(--edge);
+}
+.scNodes {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-height: 56px;
+  overflow: auto;
+  flex: 1;
+}
+.scNodes button {
+  justify-content: start;
+  white-space: nowrap;
+  overflow: hidden;
+  border-color: transparent;
+  background: transparent;
+  flex: none;
+}
+.scStudio .scCanvas {
+  position: absolute;
+  left: calc((100% + var(--sc-left) - var(--sc-right)) / 2);
+  top: calc(50% - 27px);
+  transform: translate(-50%, -50%);
+  width: min(calc(100% - var(--sc-left) - var(--sc-right) - 28px), calc((100cqh - 220px) * var(--sc-ratio)));
+  height: auto;
+  outline: none;
+}
+.scTop,
+.scBottom,
+.scMulti {
+  position: absolute;
+}
+.scTop {
+  top: 8px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+.scStudio .scBottom {
+  bottom: 0;
+  background: #1c1d21;
+  border-top: 1px solid var(--edge);
+  padding: 8px 14px;
+}
+.scStudio .scStrip {
+  height: 24px;
+  border-radius: 5px;
+  background: #303844;
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+}
+.scStrip button {
+  position: absolute;
+  top: 0;
+  background: #274775;
+  border-radius: 0;
+}
+.scStrip i {
+  position: absolute;
+  height: 100%;
+  width: 2px;
+  background: #fc9e6a;
+}
+.scStudio .scRow,
+.scStudio .scPlay {
+  width: 100%;
+  overflow: auto;
+}
+.scRow > * {
+  flex-shrink: 0;
+}
+.scTabs {
+  flex-wrap: wrap;
+}
+.scTabs button {
+  flex: auto;
+}
+.scStudio .scVector input {
+  flex: 1;
+  width: 0;
+}
+.scStudio .scRight fieldset > div:has(.scVector) {
+  flex: 1 0 100%;
+}
+.scStudio .scRight fieldset,
+.scStudio .scVector {
+  width: 100%;
+}
+.scActive {
+  color: #91bfff;
+}
+.scStudio .scMulti {
+  display: grid;
+  top: 60px;
+  bottom: 130px;
+  overflow: auto;
+}
+.scMulti button {
+  flex-direction: column;
+  min-height: 0;
+  background: #141517;
+}
+.scMulti canvas {
+  width: 100%;
+  max-height: 90%;
+  object-fit: contain;
+}
+.scEmpty {
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  height: 100%;
+  color: #adbcd1;
+}
+.scEmpty svg {
+  color: #619aff;
+}
+.scStudio [hidden] {
+  display: none !important;
+}

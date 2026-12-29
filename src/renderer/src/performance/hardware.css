@@ -1,0 +1,93 @@
+.hardware-settings {
+  background: #141517;
+  color: white;
+  padding: 12px;
+  display: grid;
+  gap: 12px;
+  min-width: 0;
+  font-size: 12px;
+  line-height: 1.5;
+}
+.hardware-settings section {
+  background: #1c1d21;
+  padding: 12px;
+  display: grid;
+  gap: 8px;
+  border: 1px solid #303339;
+  border-radius: 6px;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.hardware-settings h3 {
+  margin: 0;
+  font-size: 13px;
+  color: #fff;
+}
+.hardware-settings small {
+  color: #b2b9c8;
+  line-height: 1.5;
+}
+.hardware-settings label {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.hardware-settings input,
+.hardware-settings select {
+  max-width: 100%;
+  accent-color: #4285ff;
+}
+.hardware-settings .hw-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+  gap: 6px;
+}
+.hardware-settings button {
+  min-height: 30px;
+  background: #303743;
+  border-radius: 4px;
+  color: white;
+  white-space: normal;
+}
+.hardware-settings button:hover {
+  background: #3b5780;
+}
+.hardware-settings button:disabled {
+  opacity: 0.6;
+}
+.hardware-settings button.primary {
+  background: #255ec1;
+}
+.hardware-settings table {
+  font-variant-numeric: tabular-nums;
+  font-size: 11px;
+  text-align: left;
+}
+.hardware-settings td {
+  padding: 3px;
+  border-bottom: 1px solid #31353c;
+}
+.perf-live {
+  position: absolute;
+  right: 8px;
+  top: 8px;
+  z-index: 12;
+  padding: 6px 10px;
+  background: #101317e6;
+  color: #f7faff;
+  font:
+    11px/1.5 Consolas,
+    monospace;
+  width: max-content;
+  max-width: calc(100% - 16px);
+  max-height: calc(100% - 16px);
+  overflow: hidden;
+  pointer-events: none;
+  border-radius: 4px;
+  font-variant-numeric: tabular-nums;
+}
+.perf-live svg {
+  display: block;
+}

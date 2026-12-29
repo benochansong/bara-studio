@@ -1,0 +1,255 @@
+.sb {
+  grid-column: 1/-1;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  min-width: 900px;
+  font-size: 12px;
+  line-height: 1.42;
+}
+.sb-body {
+  display: grid;
+  grid-template-columns: clamp(205px, 19%, 300px) minmax(300px, 1fr) clamp(245px, 24%, 364px);
+  min-height: 0;
+  flex: 1;
+  gap: 1px;
+}
+.sb .sb-flex {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+.sb header,
+.sb footer,
+.sb-alert {
+  padding: 5px 11px;
+  background: #1c1d21;
+  border-block: 1px solid #30333a;
+}
+.sb .sb-alert {
+  color: #f5b942;
+}
+.sb [role='alert'] {
+  color: #ff8585;
+}
+.sb main,
+.sb-grid {
+  min-height: 0;
+  height: 100%;
+  overflow: auto;
+  min-width: 0;
+}
+.sb-panel {
+  padding: 10px 12px;
+  overflow: auto;
+  min-width: 0;
+  background: #1c1d21;
+  overflow-wrap: anywhere;
+}
+.sb-panel pre {
+  white-space: pre-wrap;
+  user-select: text;
+  font-size: 11px;
+}
+.sb fieldset {
+  border: 0;
+  padding: 0;
+  margin: 0;
+  min-width: 0;
+}
+.sb fieldset > input,
+.sb-panel > select,
+.sb .sb-seek,
+.sb-panel div > input {
+  width: 100%;
+}
+.sb header input[type='range'] {
+  width: 70px;
+}
+.sb input {
+  accent-color: #4285ff;
+}
+.sb summary {
+  padding: 7px 0;
+  color: #abc9ff;
+  cursor: pointer;
+}
+.sb small {
+  color: #aeb6c5;
+  font-size: 11px;
+}
+.sb button {
+  cursor: pointer;
+}
+.sb button:disabled {
+  opacity: 0.42;
+  cursor: default;
+}
+.sb .primary,
+.sb button[aria-pressed='true'] {
+  background: #285abd;
+  border-color: #4285ff;
+}
+.sb .primary:hover {
+  background: #3470db;
+}
+.sb-empty {
+  grid-column: 2/-1;
+  align-self: center;
+  text-align: center;
+  color: #bbc4d5;
+}
+.sb-empty svg {
+  color: #4285ff;
+}
+.sb-grid {
+  padding: 10px 4px 6px 10px;
+  background: #141517;
+  overflow-anchor: none;
+}
+.sb-grid article {
+  position: absolute;
+  cursor: pointer;
+  border-radius: 7px;
+  border: 1px solid #373a41;
+  overflow: hidden;
+  background: #1c1d21;
+  box-sizing: border-box;
+}
+.sb-grid article.selected {
+  border-color: #4285ff;
+  box-shadow: inset 0 0 0 1px #4285ff;
+  background: #18263d;
+}
+.sb-grid article.over {
+  border-left: 5px solid #f5b942;
+}
+.sb-grid article:hover {
+  border-color: #729fe8;
+}
+.sb-art,
+.sb-player > div {
+  background: #101216;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  color: #91a5c6;
+  position: relative;
+  text-align: center;
+}
+.sb-art span {
+  position: absolute;
+  bottom: 5px;
+  right: 5px;
+  color: #fff;
+  background: #141517db;
+  border-radius: 3px;
+  padding: 1px 4px;
+}
+.sb-art img,
+.sb-player img,
+.sb-player video {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.sb-copy {
+  padding: 7px 9px;
+  min-width: 0;
+  flex: 1;
+}
+.sb-copy b,
+.sb-copy small,
+.sb-copy div {
+  display: block;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.sb-copy b {
+  margin-top: 4px;
+}
+.sb-copy p {
+  margin: 5px 0;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  color: #c0c8d5;
+}
+.sb-copy .needed {
+  color: #f5b942;
+}
+.sb-copy .ready {
+  color: #42b883;
+}
+.sb-grid .row {
+  display: flex;
+}
+.sb-grid .row .sb-art {
+  width: 26%;
+}
+.sb-grid .Table .sb-copy p,
+.sb-grid .Table .sb-copy small:nth-of-type(2),
+.sb-grid .Timeline .sb-copy p {
+  display: none;
+}
+.sb-grid .List .sb-copy p {
+  -webkit-line-clamp: 1;
+}
+.sb-player {
+  margin: 15px auto;
+  width: 93%;
+}
+.sb-player > div {
+  height: clamp(120px, 35vh, 540px);
+  margin-bottom: 15px;
+}
+.sb-player > div > div {
+  padding: 10%;
+  font-size: 16px;
+}
+.sb-player progress {
+  display: block;
+  width: 100%;
+}
+.sb-strip {
+  display: flex;
+  width: 100%;
+  position: relative;
+  overflow: hidden;
+}
+.sb-strip button {
+  flex: 1 0 0;
+  padding: 0;
+  height: 17px;
+  background: #344560;
+  border: 0;
+  border-right: 1px solid #141517;
+  border-radius: 0;
+}
+.sb-strip button.alt {
+  background: #396265;
+}
+.sb-strip button.on {
+  background: #4285ff;
+}
+.sb-strip i {
+  position: absolute;
+  bottom: 0;
+  width: 2px;
+  background: #f5b942;
+  height: 4px;
+  pointer-events: none;
+}
+.sb .sb-seek {
+  padding: 0;
+  height: 8px;
+  display: block;
+}
+.sb-warnings {
+  max-height: 250px;
+  overflow: auto;
+}

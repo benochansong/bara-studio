@@ -1,0 +1,23 @@
+{
+  "checkOpen": "Check the file location, format and version.",
+  "actionOpen": "Try a verified backup in Recovery Center.",
+  "checkSave": "Check the destination, available space and write access.",
+  "actionSave": "Keep the project open and save a copy to a writable folder.",
+  "checkMedia": "Check the source path and whether the file is readable.",
+  "actionMedia": "Locate the original and relink it in the media library.",
+  "checkCodec": "Check the container and codec in media properties.",
+  "actionCodec": "Select a supported format or convert a copy.",
+  "checkHardware": "Check available memory and GPU status.",
+  "actionHardware": "Reduce parallel work or try software processing.",
+  "checkEngine": "Check FFmpeg availability, input files and output settings.",
+  "actionEngine": "Review the job log and retry after checking the settings.",
+  "checkService": "Check the server, installed model, language and permitted features.",
+  "actionService": "Refresh the provider list and select an available model.",
+  "checkAuth": "Check credentials and access for this provider.",
+  "actionAuth": "Verify the connection in AI settings without sharing your key.",
+  "checkRecovery": "Check storage space and snapshot verification.",
+  "actionRecovery": "Keep the original and inspect a verified earlier version.",
+  "checkGeneral": "Review your inputs and the operation status.",
+  "actionGeneral": "Retry when ready. If the problem persists, review diagnostics.",
+  "locSegment": "Rendering segment {{current}} of {{total}}"
+}
